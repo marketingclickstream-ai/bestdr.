@@ -2,13 +2,14 @@
 // Near-duplicate checker for bestdoctorsin copy.
 // Builds 5-word shingles for every blog post and every other content file (treated as one page document),
 // compares all pairs with Jaccard similarity, and flags:
-//   1. pairs above the threshold (default 15 percent)
+//   1. pairs above the threshold (default 15 percent, 12 percent when both documents are city pages)
 //   2. runs of repeated sentence openings inside one document (same first two words, 3 or more in a row)
 //   3. identical sentences (7 or more words) that appear in 3 or more documents
 //
 //   node scripts/check-similarity.mjs                 scan content/**/*.ts under the current directory
 //   node scripts/check-similarity.mjs --root DIR      scan DIR/content/**/*.ts
 //   node scripts/check-similarity.mjs --threshold 12  change the pair threshold (percent)
+//   node scripts/check-similarity.mjs --city-threshold 12  limit for two city page documents
 //   node scripts/check-similarity.mjs --top 15        how many top pairs to print (default 15)
 //   node scripts/check-similarity.mjs --only plastic- keep only pairs where one document id or file name contains the text
 // Exit code 1 when any pair exceeds the threshold. Add to package.json: "check:similarity": "node scripts/check-similarity.mjs"
@@ -20,6 +21,7 @@ const argv = process.argv.slice(2);
 const opt = (n, d) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : d; };
 const ROOT = resolve(opt("--root", process.cwd()));
 const THRESHOLD = Number(opt("--threshold", "15")) / 100;
+const CITY_THRESHOLD = Number(opt("--city-threshold", "12")) / 100; // two city pages: the release 5 brief asks for under 12 percent
 const TOP = Number(opt("--top", "15"));
 const ONLY = opt("--only", "");
 const K = 5;
@@ -61,8 +63,8 @@ function blogDocs(file, src) {
   return docs;
 }
 
-/** Everything else: all long string literals in the file form one page document. */
-function pageDoc(file, src) {
+/** Pulls the long string literals out of a chunk of source. */
+function literals(src) {
   const out = [];
   const strRe = /"((?:[^"\\\n]|\\.){30,})"|'((?:[^'\\\n]|\\.){30,})'|`((?:[^`\\]|\\.){30,})`/g;
   let m;
@@ -71,7 +73,25 @@ function pageDoc(file, src) {
     if (/^(?:https?:|\/|@\/|\.\/|\.\.\/)/.test(t) || /^[\w./-]+$/.test(t)) continue;
     out.push(cleanMarkup(t));
   }
-  return out.length ? [{ id: `page:${relative(ROOT, file)}`, file: basename(file), kind: "page", text: out.join("\n") }] : [];
+  return out;
+}
+
+/**
+ * Everything else: all long string literals in the file form one page document, except that each
+ * "const x: CityTreatmentPage = {...}" block is its own document (id city:<file>:<name>). Two city pages in one
+ * file are then compared with each other and with every other city page.
+ */
+function pageDoc(file, src) {
+  const out = [];
+  let rest = src;
+  for (const m of src.matchAll(/\nconst (\w+): CityTreatmentPage = \{[\s\S]*?\n\};\n/g)) {
+    rest = rest.replace(m[0], "\n");
+    const lits = literals(m[0]);
+    if (lits.length) out.push({ id: "city:" + basename(file, ".ts") + ":" + m[1], file: basename(file), kind: "city", text: lits.join("\n") });
+  }
+  const lits = literals(rest);
+  if (lits.length) out.push({ id: "page:" + relative(ROOT, file), file: basename(file), kind: "page", text: lits.join("\n") });
+  return out;
 }
 
 const docs = [];
@@ -105,7 +125,10 @@ for (let i = 0; i < live.length; i++) {
   }
 }
 pairs.sort((x, y) => y.jaccard - x.jaccard);
-const over = pairs.filter((p) => p.jaccard > THRESHOLD);
+const isCity = (id) => id.startsWith("city:");
+const limitFor = (p) => (isCity(p.a) && isCity(p.b) ? CITY_THRESHOLD : THRESHOLD);
+const over = pairs.filter((p) => p.jaccard > limitFor(p));
+const cityPairs = pairs.filter((p) => isCity(p.a) && isCity(p.b));
 
 // ---------- sentence checks ----------
 
@@ -143,10 +166,12 @@ const repeatedSentences = [...dupe.entries()].filter(([, ids]) => ids.length >= 
 
 const pct = (x) => (x * 100).toFixed(1) + "%";
 const plastic = live.filter((d) => /plastic|tummy|rhinoplasty|septoplasty|breast|keloid|mommy|diastasis|body-contouring|surgery-leave|consultation|quote|registration|wedding|season|revision|mini-vs/.test(d.id));
-console.log(`Documents compared: ${live.length} (${live.filter((d) => d.kind === "post").length} posts, ${live.filter((d) => d.kind === "page").length} page files). Pairs: ${pairs.length}. Shingle size: ${K} words.`);
+console.log(`Documents compared: ${live.length} (${live.filter((d) => d.kind === "post").length} posts, ${live.filter((d) => d.kind === "page").length} page files, ${live.filter((d) => d.kind === "city").length} city pages). Pairs: ${pairs.length}. Shingle size: ${K} words.`);
 console.log(`\nTop ${TOP} pairs by Jaccard:`);
 for (const p of pairs.slice(0, TOP)) console.log(`  ${pct(p.jaccard).padStart(6)}  (shared ${String(p.shared).padStart(4)}, containment ${pct(p.contain).padStart(6)})  ${p.a}  <>  ${p.b}`);
-console.log(`\nPairs over ${THRESHOLD * 100}%: ${over.length}`);
+console.log(`\nCity page pairs: ${cityPairs.length}, max ${pct(cityPairs[0]?.jaccard ?? 0)}, mean ${pct(cityPairs.length ? cityPairs.reduce((t, p) => t + p.jaccard, 0) / cityPairs.length : 0)} (limit ${CITY_THRESHOLD * 100}%)`);
+for (const p of cityPairs.slice(0, 5)) console.log(`  ${pct(p.jaccard).padStart(6)}  ${p.a}  <>  ${p.b}`);
+console.log(`\nPairs over their limit (${THRESHOLD * 100}% in general, ${CITY_THRESHOLD * 100}% for two city pages): ${over.length}`);
 for (const p of over) console.log(`  [error] ${pct(p.jaccard)}  ${p.a}  <>  ${p.b}`);
 console.log(`\nRepeated sentence openings (3 or more in a row, same first two words): ${openingFindings.length}`);
 for (const f of openingFindings) console.log(`  [warn] ${f.id}: "${f.opener}" x${f.run}`);

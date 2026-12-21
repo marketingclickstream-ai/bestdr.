@@ -5,13 +5,15 @@
  *   supabase/seed-add.sql  release 2 for staging. Runs the 0002 migration, then UPSERTS every table (on conflict do update)
  *                          and publishes the written pages and guides (published = true). Safe to run repeatedly.
  *   supabase/seed-add-skin-hair.sql  release 3: only the six skin, hair and injectable topics. Idempotent, never unpublishes, gated city pages stay published = false.
+ *   supabase/seed-add-plastic.sql  release 5: the 18 plastic surgery pillars with their city pages (all unpublished), cost lines, FAQs and guides. Idempotent, non-destructive,
+ *                          never overwrites published or reviewer_id.
  *   npm run seed:sql
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fixtures } from "../lib/data/fixtures";
 import { cityPageStatus } from "../lib/pages";
-import { SLUGS } from "../content/slugs";
+import { PLASTIC_PILLAR_SLUGS, SLUGS } from "../content/slugs";
 
 const q = (v: unknown): string => {
   if (v === null || v === undefined) return "null";
@@ -51,11 +53,11 @@ function build(mode: "seed" | "add"): string {
   const tCols = ["slug", "category", "care_kind", "include_keys", "seo", "cost_page", "name", "menu_name", "alternate_name", "summary", "procedure", "national_range", "cost_factors", "desk_work", "card_blurb", "icon", "related", "read_slugs", "video_slugs", "reviewer_id", "content", "display", "images", "published"];
   sql += table("treatments", tCols,
     f.treatments.map((t) => [t.slug, t.category, t.careKind ?? null, t.includeKeys ?? null, t.seo ?? null, t.costPage ?? null, t.name, t.menuName, t.alternateName ?? null, t.summary, t.procedure, t.nationalRange ?? null, t.costFactors, t.deskWork, t.cardBlurb, t.icon, t.related, t.readSlugs, t.videoSlugs, t.reviewerId, t.content, t.display ?? null, t.images ?? null, pubTreatment(t)]),
-    "(slug)", U(tCols.filter((c) => c !== "slug")));
+    "(slug)", U(tCols.filter((c) => c !== "slug" && c !== "reviewer_id")));
   const pCols = ["treatment_slug", "city_slug", "is_placeholder", "published", "reviewer_id", "meta_description", "price_min_inr", "price_max_inr", "price_from_inr", "price_valid_as_of", "price_collected_on", "price_data_points", "price_source_type", "price_is_sample", "price_chip_label", "price_basis", "includes", "facilities", "travel", "local_context", "usefulness", "signoffs", "lighthouse_ok", "before_after", "local_copy", "images", "local_notes", "seo_title", "h1", "intro", "sections"];
   sql += table("treatment_city_pages", pCols,
     f.pages.map((p) => [p.treatmentSlug, p.citySlug, p.isPlaceholder, pubPage(p), p.reviewerId, p.metaDescription ?? null, p.price?.minInr ?? null, p.price?.maxInr ?? null, p.price?.fromInr ?? null, p.price?.validAsOf ?? null, p.price?.collectedOn ?? null, p.price?.dataPoints ?? null, p.price?.sourceType ?? null, p.price?.isSample ?? true, p.price?.chipLabel ?? null, p.price?.basis ?? null, p.includes, p.facilities, p.travel, p.localContext, p.usefulness, p.signoffs, p.lighthouseOk, p.beforeAfter, p.localCopy, p.images ?? null, p.localNotes ?? [], p.seoTitle ?? null, p.h1 ?? null, p.intro ?? null, p.sections ?? null]),
-    "(treatment_slug, city_slug)", U(pCols.filter((c) => c !== "treatment_slug" && c !== "city_slug")));
+    "(treatment_slug, city_slug)", U(pCols.filter((c) => c !== "treatment_slug" && c !== "city_slug" && c !== "reviewer_id")));
   // Costs: the unique index costs_unique_line (migration 0002) makes this safe to repeat.
   sql += table("costs", ["treatment_slug", "city_slug", "position", "component", "min_inr", "max_inr", "note"],
     f.costs.map((c) => [c.treatmentSlug, c.citySlug, c.position, c.component, c.minInr, c.maxInr, c.note]),
@@ -80,8 +82,9 @@ const migration3 = readFileSync(join(process.cwd(), "supabase/migrations/0003_sk
 // Only the six skin, hair and injectable topics and what hangs off them. Idempotent: every statement upserts, and
 // `published` is never overwritten on conflict, so re-running it cannot unpublish something a person published.
 // New rows start unpublished when the page fails the publish gate (sample price, no partner facility, no reviewer).
-const NEW_SLUGS: string[] = [SLUGS.acne, SLUGS.hydrafacial, SLUGS.toxin, SLUGS.antiAging, SLUGS.prp, SLUGS.hairTransplant];
-function buildSkinHair(): { sql: string; passing: number; gated: number } {
+const SKIN_HAIR_SLUGS: string[] = [SLUGS.acne, SLUGS.hydrafacial, SLUGS.toxin, SLUGS.antiAging, SLUGS.prp, SLUGS.hairTransplant];
+const PLASTIC_SLUGS: string[] = [...PLASTIC_PILLAR_SLUGS];
+function buildScoped(NEW_SLUGS: string[], opts: { cityPagesPublished: boolean }): { sql: string; passing: number; gated: number } {
   const inNew = (slug: string | null) => slug !== null && NEW_SLUGS.includes(slug);
   const ts = f.treatments.filter((t) => inNew(t.slug));
   const ps = f.pages.filter((p) => inNew(p.treatmentSlug));
@@ -100,11 +103,11 @@ function buildSkinHair(): { sql: string; passing: number; gated: number } {
   const tCols = ["slug", "category", "care_kind", "include_keys", "seo", "cost_page", "name", "menu_name", "alternate_name", "summary", "procedure", "national_range", "cost_factors", "desk_work", "card_blurb", "icon", "related", "read_slugs", "video_slugs", "reviewer_id", "content", "display", "images", "published"];
   sql += table("treatments", tCols,
     ts.map((t) => [t.slug, t.category, t.careKind ?? null, t.includeKeys ?? null, t.seo ?? null, t.costPage ?? null, t.name, t.menuName, t.alternateName ?? null, t.summary, t.procedure, t.nationalRange ?? null, t.costFactors, t.deskWork, t.cardBlurb, t.icon, t.related, t.readSlugs, t.videoSlugs, t.reviewerId, t.content, t.display ?? null, t.images ?? null, Boolean(t.content)]),
-    "(slug)", tCols.filter((c) => c !== "slug" && c !== "published"));
+    "(slug)", tCols.filter((c) => c !== "slug" && c !== "published" && c !== "reviewer_id"));
   const pCols = ["treatment_slug", "city_slug", "is_placeholder", "published", "reviewer_id", "meta_description", "price_min_inr", "price_max_inr", "price_from_inr", "price_valid_as_of", "price_collected_on", "price_data_points", "price_source_type", "price_is_sample", "price_chip_label", "price_basis", "includes", "facilities", "travel", "local_context", "usefulness", "signoffs", "lighthouse_ok", "before_after", "local_copy", "images", "local_notes", "seo_title", "h1", "intro", "sections"];
   sql += table("treatment_city_pages", pCols,
-    ps.map((p) => [p.treatmentSlug, p.citySlug, p.isPlaceholder, !p.isPlaceholder && status(p).gate.passed, p.reviewerId, p.metaDescription ?? null, p.price?.minInr ?? null, p.price?.maxInr ?? null, p.price?.fromInr ?? null, p.price?.validAsOf ?? null, p.price?.collectedOn ?? null, p.price?.dataPoints ?? null, p.price?.sourceType ?? null, p.price?.isSample ?? true, p.price?.chipLabel ?? null, p.price?.basis ?? null, p.includes, p.facilities, p.travel, p.localContext, p.usefulness, p.signoffs, p.lighthouseOk, p.beforeAfter, p.localCopy, p.images ?? null, p.localNotes ?? [], p.seoTitle ?? null, p.h1 ?? null, p.intro ?? null, p.sections ?? null]),
-    "(treatment_slug, city_slug)", pCols.filter((c) => c !== "treatment_slug" && c !== "city_slug" && c !== "published"));
+    ps.map((p) => [p.treatmentSlug, p.citySlug, p.isPlaceholder, opts.cityPagesPublished && !p.isPlaceholder && status(p).gate.passed, p.reviewerId, p.metaDescription ?? null, p.price?.minInr ?? null, p.price?.maxInr ?? null, p.price?.fromInr ?? null, p.price?.validAsOf ?? null, p.price?.collectedOn ?? null, p.price?.dataPoints ?? null, p.price?.sourceType ?? null, p.price?.isSample ?? true, p.price?.chipLabel ?? null, p.price?.basis ?? null, p.includes, p.facilities, p.travel, p.localContext, p.usefulness, p.signoffs, p.lighthouseOk, p.beforeAfter, p.localCopy, p.images ?? null, p.localNotes ?? [], p.seoTitle ?? null, p.h1 ?? null, p.intro ?? null, p.sections ?? null]),
+    "(treatment_slug, city_slug)", pCols.filter((c) => c !== "treatment_slug" && c !== "city_slug" && c !== "published" && c !== "reviewer_id"));
   sql += table("costs", ["treatment_slug", "city_slug", "position", "component", "min_inr", "max_inr", "note"],
     f.costs.filter((c) => inNew(c.treatmentSlug)).map((c) => [c.treatmentSlug, c.citySlug, c.position, c.component, c.minInr, c.maxInr, c.note]),
     "(treatment_slug, (coalesce(city_slug, '')), position)", ["component", "min_inr", "max_inr", "note"]);
@@ -117,7 +120,10 @@ function buildSkinHair(): { sql: string; passing: number; gated: number } {
     "(slug)", bCols.filter((c) => c !== "slug" && c !== "published"));
   return { sql, passing, gated: ps.length - passing };
 }
-const sh = buildSkinHair();
+const sh = buildScoped(SKIN_HAIR_SLUGS, { cityPagesPublished: true });
+const NEW_SLUGS = SKIN_HAIR_SLUGS;
+const plasticBuilt = buildScoped(PLASTIC_SLUGS, { cityPagesPublished: false });
+
 
 const seed = `-- Generated by \`npm run seed:sql\` from content/*.ts. Sample data only. Do not edit by hand.
 -- Run supabase/migrations/0001_init.sql and 0002_release2.sql first (0003 is included below). Safe to run repeatedly (every table has a conflict rule).
@@ -158,7 +164,23 @@ select t.slug, t.category, t.published, (select count(*) from public.treatment_c
   from public.treatments t where t.slug in (${NEW_SLUGS.map((x) => `'${x}'`).join(", ")}) order by t.slug;
 `;
 
+const plastic = `-- Release 5: all 18 plastic surgery pillars (hub, cost page, 4 city pages each). Generated by \`npm run seed:sql\` from content/*.ts. Sample data only.
+-- Run supabase/migrations/0001_init.sql first. This file applies 0003 (idempotent, no new migration is needed) and then upserts only the 18 pillars:
+-- ${PLASTIC_SLUGS.join(", ")}.
+-- Idempotent and non-destructive: no statement removes rows or objects. Every statement upserts. \`published\` and \`reviewer_id\` are never overwritten on conflict,
+-- so re-running cannot unpublish a page or replace a real reviewer that has been entered.
+-- City pages are inserted with published = false (${PLASTIC_SLUGS.length * 4} city pages expected). Pillar pages start published = true only when they have written content.
+-- Published pages still stay noindex on the site while a price is sample data, no partner facility exists or no reviewer is assigned.
+
+${migration3}
+${plasticBuilt.sql}-- Check
+select t.slug, t.published, (select count(*) from public.treatment_city_pages p where p.treatment_slug = t.slug) as city_pages,
+       (select count(*) from public.treatment_city_pages p where p.treatment_slug = t.slug and p.published) as published_city_pages
+  from public.treatments t where t.slug in (${PLASTIC_SLUGS.map((x) => `'${x}'`).join(", ")}) order by t.slug;
+`;
+
 writeFileSync(join(process.cwd(), "supabase/seed.sql"), seed);
+writeFileSync(join(process.cwd(), "supabase/seed-add-plastic.sql"), plastic);
 writeFileSync(join(process.cwd(), "supabase/seed-add-skin-hair.sql"), skinHair);
 writeFileSync(join(process.cwd(), "supabase/seed-add.sql"), add);
 console.log(`supabase/seed.sql ${seed.length} bytes, supabase/seed-add.sql ${add.length} bytes, supabase/seed-add-skin-hair.sql ${skinHair.length} bytes`);

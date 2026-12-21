@@ -209,7 +209,19 @@ const HUBS = {
   "anti-aging": "/anti-aging-treatment", prp: "/prp-treatment", "hair-transplant": "/hair-transplant",
 };
 
-const PLASTIC_HUBS = ["/plastic-surgery", "/tummy-tuck", "/rhinoplasty", "/breast-augmentation", "/breast-reduction", "/blepharoplasty", "/otoplasty"];
+// Release 5: all 18 plastic surgery pillars have a hub page.
+const PLASTIC_HUBS = ["/plastic-surgery", "/tummy-tuck", "/rhinoplasty", "/breast-augmentation", "/breast-reduction", "/blepharoplasty", "/otoplasty",
+  "/arm-lift", "/thigh-lift", "/neck-lift", "/brow-lift", "/body-lift", "/scar-revision", "/facelift", "/chin-augmentation", "/cheek-augmentation",
+  "/breast-lift", "/mommy-makeover", "/earlobe-repair"];
+
+// Every blog slug in content/blog/*.ts, so a /learn/ link to a post that does not exist is reported.
+const BLOG_SLUGS = new Set();
+try {
+  for (const f of readdirSync(join(ROOT, "content", "blog"))) {
+    if (!f.endsWith(".ts")) continue;
+    for (const m of readFileSync(join(ROOT, "content", "blog", f), "utf8").matchAll(/\n\s*slug:\s*"([^"]+)"/g)) BLOG_SLUGS.add(m[1]);
+  }
+} catch { /* no blog folder under this root */ }
 
 function plainWords(body) {
   const t = body
@@ -255,6 +267,14 @@ function shapeCheck(rel, src) {
     if (!/\[\[link:\s*\/cost\//.test(body)) wshape("links", "no link to a cost page");
     if (!/^plastic-/.test(stem) && !/\[\[link:\s*\/[a-z-]+-in-(?:delhi|gurgaon|lucknow|kanpur)\s*\|/.test(body)) wshape("links", "no link to a city page");
     if ((body.match(/\[\[link:\s*\/learn\//g) ?? []).length < 2) wshape("links", "fewer than 2 related post links");
+    // A related post link must point to a slug that exists, and a post must not link to itself.
+    for (const lm of body.matchAll(/\[\[link:\s*\/learn\/([a-z0-9-]+)\s*\|/g)) {
+      if (BLOG_SLUGS.size && !BLOG_SLUGS.has(lm[1])) wshape("links", `/learn/${lm[1]} is not an existing post slug`);
+      if (lm[1] === slug) wshape("links", "post links to itself");
+    }
+    // Two or more FAQ lines are expected on every post, and four or more on plastic posts.
+    const faqCount = (body.match(/^\[\[faq:/gm) ?? []).length;
+    if (/^plastic-/.test(stem) && faqCount > 0 && faqCount < 4) wshape("faq", `only ${faqCount} FAQ lines (aim for 4 to 5)`);
     // FAQ lines must hold exactly one separator and no nested markup.
     for (const m of body.matchAll(/\[\[faq:([^\n]*)\]\]$/gm)) {
       const inner = m[1];
