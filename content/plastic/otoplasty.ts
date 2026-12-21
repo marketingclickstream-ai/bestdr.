@@ -474,6 +474,304 @@ const faqs: FaqRow[] = [
   faqRow(T, "delhi", "ot-del-adult", 23, "I am an adult in Delhi. Do I decide for myself?", "An adult gives their own consent. The surgeon still explains what the operation can change and what it cannot."),
 ];
 
+// ------------------------------------------------------------------ Gurgaon, Lucknow and Kanpur city pages (release 5)
+const otGurgaon: CityTreatmentPage = {
+  ...cityBase(T, "gurgaon"),
+  seoTitle: "Otoplasty in Gurgaon: Cost, Recovery, Consent",
+  h1: "Otoplasty (ear pinning) in Gurgaon",
+  metaDescription: "Otoplasty in Gurgaon: sample cost lines, consent as the surgeon decides, planning around school clubs, swimming and office life, and road travel.",
+  intro: "The sample total for otoplasty in Gurgaon depends on the method, the anaesthesia and the facility. No price is shown because no partner facility is confirmed. Gurgaon patients are often adults in corporate jobs or children in schools with swimming and sports clubs, so the plan covers a head band, hair and weeks away from the pool.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Gurgaon yet. Otoplasty is usually a day-care operation. The type of anaesthesia depends on the person and is the surgeon's and anaesthetist's decision, so ask who gives it and how they plan for a parent or an adult to be nearby.",
+    partners: [{ type: "Day-care facility with a theatre in Gurgaon (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "Who obtains consent and how", why: "Consent for a minor is the surgeon's decision, made with the facility and the family", ask: "Can I see the consent process and who signs, in writing, before booking?" },
+      { check: "An anaesthetist matched to the patient", why: "A child and an adult need different planning", ask: "Who gives the anaesthesia, and what is their experience with this age group?" },
+      { check: "Photograph storage", why: "Clinics photograph ears for planning", ask: "Where are the photographs kept, and who may see them?" },
+    ],
+  },
+  travel: {
+    intro: "Families and adults come to Gurgaon from Delhi, Noida and Faridabad. Otoplasty is a day case, so the trips are a ride home, a dressing check a week later and a review a few weeks on. A car suits all of them, and the NH48 hours are the problem.",
+    airport: "Indira Gandhi International Airport is close to Gurgaon (to be verified for road time)",
+    station: "Gurgaon railway station is small, and many long-distance travellers use New Delhi or Delhi Cantt (to be verified)",
+    stayDays: "To be confirmed by the partner. A same-day return is usual for a day-care operation {pending}",
+    metro: "The Delhi Metro Yellow Line and the Rapid Metro serve parts of the city (to be verified). A knock to a bandaged ear is the main risk in a crowd, so a cab is easier.",
+    roadTimes: [
+      { from: "South Delhi", time: "30 to 75 min", tip: "A mid-day dressing check avoids school traffic" },
+      { from: "Noida", time: "75 to 150 min", tip: "Ask whether the dressing check can be a photo review followed by one visit" },
+      { from: "Faridabad", time: "60 to 120 min", tip: "Plan a parent or companion in the car" },
+      { from: "Delhi airport", time: "20 to 50 min", tip: "Ask when you may fly home before buying a ticket {pending}" },
+    ],
+    privacyNote: "A child's health information belongs to the family. In a gated society, the guard and neighbours see a child arrive in a bandage, so decide what you will say.",
+    mapCaption: "Travel into Gurgaon from Delhi, the NCR towns and the airport, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Gurgaon facility, if any, will do otoplasty, and its type", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: Gurgaon school term and break dates for the coming year (public school calendars)", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: current road times on NH48 at peak hours", source: "", asOf: "" },
+  ],
+  usefulness: "For Gurgaon families and working adults who want to plan ear surgery around swimming, sports clubs, long hair and office life, and to see how consent and a guardian's role are the surgeon's decision.",
+  localCopy: [
+    "Gurgaon children often have swimming, football and tennis clubs, so the sport pause is the main plan.",
+    "Adults in offices often have long hair and can hide the head band under a scarf or hair.",
+    "Parents here usually bring several questions at once, and a written list from the clinic helps.",
+  ],
+  localNotes: [
+    { heading: "Swimming and club sport", text: "Swimming, football and cricket nets all risk a knock or wet dressings. Ask for dates for each activity, and tell the coach about the pause. {pending}" },
+    { heading: "Consent and the surgeon's decision", text: "How a child's own wishes are heard, and how a parent or guardian takes part, is decided by the surgeon with the facility and the family. Ask each clinic for its process in writing." },
+    { heading: "Long hair and a head band", text: "Hair can hide a head band, but it also holds dust and sweat. Ask about washing the hair, and about how to keep the dressing dry. {pending}" },
+    { heading: "Adults at the office", text: "An adult can plan a week at home and wear the head band at night for some weeks. Ask what to say on video calls, and when headphones are allowed." },
+  ],
+  sections: [
+    {
+      heading: "Planning around the pool and the field",
+      paragraphs: [
+        "Gurgaon has many clubs and school pools, and a child who swims, plays football or does martial arts has several things to pause. A head band is worn day and night at first, and then at night for some weeks. Wet hair and a knock to the ear can undo the repair or irritate the wound.",
+        "Ask the surgeon for the dates for each activity, and write them down for the coach and the school. For contact sports, ask whether a helmet or a head guard is allowed and when.",
+      ],
+    },
+    {
+      heading: "A conversation with a child, and with a teenager",
+      paragraphs: [
+        "A parent usually raises the question after the child has been teased or has hidden the ears with hair. Talk to the child alone first, about what they feel. A child who does not want the operation is a reason to pause. How a child's wishes are heard and how consent is taken is the surgeon's decision, made with the facility and the family, and clinics differ.",
+        "Ask the surgeon how they speak to children, and whether the child can meet the team beforehand. A calm visit before the day helps.",
+      ],
+    },
+    {
+      heading: "Ears at the office",
+      paragraphs: [
+        "Adults in Gurgaon often ask about otoplasty after years of covering the ears with hair. A week at home is a common plan, and a head band at night for some weeks follows. {pending} Headphones, earbuds and a headset press on the ear, so ask when each is allowed. Video calls need earphones for many people, so plan which calls to join with no headset.",
+        "Spectacles and masks hook behind the ear and can press on the repair. Ask for a rule on both, and for how to wear the head band under a cap.",
+      ],
+    },
+    {
+      heading: "Dressings, hair washing and the first review",
+      paragraphs: [
+        "The dressing stays on for a few days. The first review removes it, and the surgeon checks the wound. Hair washing is allowed after that, in a careful way. Many families use a cup and a hand shower, and keep soap out of the ears. Ask the nurse to show you before you leave.",
+        "A dressing that is wet, bleeding or smelly needs a call. Note the number of the clinic, and ask whether a photograph is welcome.",
+      ],
+    },
+    {
+      heading: "Calendars, exams and the school year",
+      paragraphs: [
+        "School boards in Gurgaon run different calendars, and many children have tests in the winter and summer. Choose a break with enough room before exams. A child who is anxious about exams may need a calm month. Ask the surgeon how much time to take away from school and from physical education. {pending}",
+        "For an adult, avoid the weeks before a big presentation, a wedding or a long trip.",
+      ],
+    },
+    {
+      heading: "Questions for the surgeon",
+      paragraphs: [
+        "Ask which method will be used, where the cuts lie and how the dressing and the head band work. Ask what happens if the ears look uneven or if a stitch gives way. Ask about the plan for a child who is anxious on the day, and about who stays with a child. Keep the answers in writing, and let the child ask questions too.",
+      ],
+    },
+  ],
+};
+
+const otLucknow: CityTreatmentPage = {
+  ...cityBase(T, "lucknow"),
+  seoTitle: "Otoplasty in Lucknow: Cost, Recovery, Consent",
+  h1: "Otoplasty (ear pinning) in Lucknow",
+  metaDescription: "Otoplasty in Lucknow: sample cost lines, consent as the surgeon decides, the April school year and festival calendar, caps and dupattas, district travel.",
+  intro: "The sample total for otoplasty in Lucknow depends on the method, the anaesthesia and the facility. No price is shown because no partner facility is confirmed. Lucknow families ask about the school year that starts in April, about festivals that fill the calendar, and about the trip from a district town with a child in a bandage.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Lucknow yet. Otoplasty is usually a day-care operation. Ask who gives the anaesthesia, whether a parent can stay near a child and how the facility manages consent, which is the surgeon's decision made with the facility and the family.",
+    partners: [{ type: "Day-care facility with a theatre in Lucknow (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "Consent steps in plain words", why: "Parents and young adults often meet the form only on the day", ask: "Can I read the consent form and the steps in advance?" },
+      { check: "Facility for a family from out of town", why: "Districts are far, and a night nearby may be needed", ask: "Is there a place nearby to rest, and what does it cost?" },
+      { check: "Dressing and review dates", why: "A visit at a fixed day helps district families", ask: "On which days are the dressing and the head band checks, and can a local doctor help in between?" },
+    ],
+  },
+  travel: {
+    intro: "Families come to Lucknow from Barabanki, Unnao, Sitapur, Raebareli and Hardoi. For an ear operation, the main concern is the road: a bandaged ear in a crowded bus or a shared vehicle is exposed to knocks, and the dressing check comes within the first week.",
+    airport: "Chaudhary Charan Singh International Airport, Amausi (to be verified)",
+    station: "Lucknow Charbagh, and Lucknow Junction (Gomti Nagar is also used, to be verified)",
+    stayDays: "To be confirmed by the partner. A same-day return is usual for a day-care operation {pending}",
+    metro: "Lucknow has a metro line on a north to south route (to be verified). A crowded car is a risk for a bandaged ear, so a family car or a booked cab is better.",
+    roadTimes: [
+      { from: "Barabanki", time: "40 to 80 min", tip: "A same-day return is workable with a parent in the car" },
+      { from: "Unnao", time: "60 to 100 min", tip: "Plan the dressing check for a morning" },
+      { from: "Sitapur", time: "90 to 150 min", tip: "Ask about a stay in Lucknow for the first night" },
+      { from: "Raebareli", time: "90 to 150 min", tip: "A written plan lets a local doctor help between visits" },
+    ],
+    privacyNote: "A family decision about a child's ears can draw many opinions from relatives. Decide who is told, and keep a short answer ready for visitors.",
+    mapCaption: "Travel into Lucknow from nearby towns and districts, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Lucknow facility, if any, will do otoplasty, and its type", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: Lucknow school session dates and winter break dates for the coming year (public school calendar)", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: Lucknow monthly temperature figures for wearing a head band", source: "", asOf: "" },
+  ],
+  usefulness: "For Lucknow and district families who want to plan ear surgery around the April school session, winter caps, festivals and long road trips, and to understand how consent is the surgeon's decision.",
+  localCopy: [
+    "A Lucknow school year starts in April, so a winter break is the usual window.",
+    "Winter caps and shawls hide a head band, which suits families who want privacy.",
+    "The district road is the real obstacle for a child in a bandage.",
+  ],
+  localNotes: [
+    { heading: "The April session", text: "Many schools in Lucknow begin the session in April, with half-yearly exams in the autumn. A winter break gives the longest quiet window. Ask the school about make-up work if the plan crosses a term." },
+    { heading: "Caps, shawls and the head band", text: "In winter, a woollen cap or a shawl covers the head band. In summer, the head band is hot and the skin under it sweats. Ask the surgeon about each month. {pending}" },
+    { heading: "Earrings and piercing", text: "Many girls and some adults have pierced ears and wear earrings. Ask when you can wear earrings again, and whether to remove them before surgery. Do not pierce a healing ear." },
+    { heading: "A relative or two", text: "Bring one adult who can drive and listen to the instructions. Too many visitors can overwhelm a child who has had anaesthesia." },
+  ],
+  sections: [
+    {
+      heading: "A winter break plan",
+      paragraphs: [
+        "Lucknow winters are cool, and schools often shut for a break in January. A cool month suits a head band, and a break keeps the child out of the playground for a while. The risk is fog and cold weather, which bring coughs, and a child who vomits after anaesthesia or coughs a lot needs a plan. Ask what to do if the child falls ill.",
+        "If the break is short, ask whether the school will allow a few extra days off, and whether there are tests in the week you return. {pending}",
+      ],
+    },
+    {
+      heading: "Earrings, jhumkas and festivals",
+      paragraphs: [
+        "In many families, ear piercing and earrings are part of growing up and of festivals. After otoplasty, earrings wait until the wounds heal, and a heavy jhumka drags on the ear. Ask the surgeon for the day you may wear studs again, and for heavy earrings. A girl who loves her earrings needs to hear the plan from the surgeon.",
+        "If the date overlaps Eid or Diwali, ask which ceremonies and which clothing you can manage in the first weeks. Dupattas and caps can cover a bandage, but a dupatta pinned on the ear is not allowed.",
+      ],
+    },
+    {
+      heading: "The road from the districts",
+      paragraphs: [
+        "A child with a bandaged ear on a long road needs a seat in a car and a parent beside them. Avoid a crowded shared jeep or a bus. A first dressing check follows within about a week, and a stay near the facility may be easier than two long trips. Ask what the stay costs and what is included. {tbc}",
+        "If a local doctor will help between visits, give them a written summary of what was done, which dressing was applied and which signs need a call.",
+      ],
+    },
+    {
+      heading: "Talking about consent and a child's wishes",
+      paragraphs: [
+        "Consent for a minor is the surgeon's decision, made with the facility and the family, so practices differ. Ask each clinic how it works: who signs, how the child is heard and what happens if the child says no on the day. A clear answer in writing is a good sign.",
+        "In a large family, one person usually speaks for the child. Make sure the child's own words are heard in the room, and that the surgeon meets them.",
+      ],
+    },
+    {
+      heading: "Adults and the older student",
+      paragraphs: [
+        "A young adult often chooses otoplasty after college entrance exams or before a job. A week at home is a common plan. The head band is worn at night for weeks. Plan when exams, interviews and photographs fall. A surgeon may suggest that you wait a few months before important photographs. {pending}",
+        "If a parent is anxious, bring them to the consultation so that they hear the same plan.",
+      ],
+    },
+    {
+      heading: "Questions for the facility",
+      paragraphs: [
+        "Ask whether the unit has an anaesthetist who sees children regularly, whether a parent can sit with the child in the recovery area and who calls you after discharge. Ask what happens if there is bleeding or pain at night, and where to go. Ask for the dressing and the head band instructions in writing, in a language the family reads easily.",
+      ],
+    },
+  ],
+};
+
+const otKanpur: CityTreatmentPage = {
+  ...cityBase(T, "kanpur"),
+  seoTitle: "Otoplasty in Kanpur: Cost, Recovery, Consent",
+  h1: "Otoplasty (ear pinning) in Kanpur",
+  metaDescription: "Otoplasty in Kanpur: sample cost lines, consent as the surgeon decides, a head band in loo season, power cuts and fans, and travel from Unnao.",
+  intro: "The sample total for otoplasty in Kanpur depends on the method, the anaesthesia and the facility. No price is shown because no partner facility is confirmed. Kanpur families ask about a head band in the hot dry months, about fans and power cuts at night, and about who decides when a child is the patient.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Kanpur yet. Otoplasty is usually a day-care operation. Ask who gives the anaesthesia, how consent is managed, and whether a parent can be with the child before and after.",
+    partners: [{ type: "Day-care facility with a theatre in Kanpur (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "Power cut plan", why: "A dressing check or a recovery room without power is a problem", ask: "Does the facility have a generator and an inverter for the recovery area?" },
+      { check: "Anaesthesia plan for the patient", why: "A child and an adult need different planning", ask: "Who gives the anaesthesia and how do you decide between local and general?" },
+      { check: "A call line for the first night", why: "Pain or bleeding can start at night", ask: "Whom do I call, and can I send a photograph?" },
+    ],
+  },
+  travel: {
+    intro: "Most families who come to a Kanpur facility live in the city or in Unnao and Kanpur Dehat. The trip is short, but the two-wheeler habit is the issue: a child with a bandaged ear should not sit on a scooter in the wind.",
+    airport: "Kanpur Airport at Chakeri has limited services (to be verified). Many travellers use Lucknow airport",
+    station: "Kanpur Central",
+    stayDays: "To be confirmed by the partner. A same-day return is usual for a day-care operation {pending}",
+    metro: "Kanpur has a metro line that covers part of the city (to be verified). A family car or cab is easier with a bandaged child.",
+    roadTimes: [
+      { from: "Unnao", time: "40 to 80 min", tip: "Travel in a car with a parent, and avoid the scooter" },
+      { from: "Kanpur Dehat", time: "60 to 120 min", tip: "Ask whether a dressing check can be near home" },
+      { from: "Lucknow", time: "90 to 150 min", tip: "Compare Lucknow options and the follow-up plan before deciding" },
+      { from: "Fatehpur", time: "90 to 150 min", tip: "Plan a night in Kanpur after the operation" },
+    ],
+    privacyNote: "In a city where families know each other, a child with a head band gets questions at school. Prepare a short answer with the child.",
+    mapCaption: "Travel into Kanpur from nearby towns, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Kanpur facility, if any, will do otoplasty, and its type", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: Kanpur school vacation dates and summer temperature records for the coming year", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: backup power at the partner facility", source: "", asOf: "" },
+  ],
+  usefulness: "For Kanpur and district families who want to plan ear surgery around the hot months, power cuts, school terms and the scooter, and to know how consent is the surgeon's decision.",
+  localCopy: [
+    "A Kanpur summer vacation is hot, and a head band at night in a room without a working fan is hard.",
+    "The scooter is the default family vehicle, and it is the wrong one for the first weeks.",
+    "In a close community, a child with a head band attracts questions at school.",
+  ],
+  localNotes: [
+    { heading: "Summer vacation and the head band", text: "The long summer break is the usual window, but it is the hottest time. A head band holds heat. Ask how to keep the skin dry, and which cotton lining to use. {pending}" },
+    { heading: "Fans, coolers and power cuts", text: "A night with no fan is hard with a head band. Plan an inverter, a table fan with battery or a cooler, and keep the head band clean and dry." },
+    { heading: "The scooter", text: "Many Kanpur families travel by scooter. A child with a bandaged ear needs a seat in a car for at least the first week. Ask the surgeon about the helmet and when." },
+    { heading: "Questions at school", text: "Children ask questions about a head band. Prepare a short and true answer with your child, and tell the class teacher." },
+  ],
+  sections: [
+    {
+      heading: "Heat, a head band and the long summer break",
+      paragraphs: [
+        "A Kanpur summer vacation is long, which suits an operation that needs quiet weeks. May and June are also very hot. A head band is worn day and night at first, and the skin under it sweats, itches and can break down. Ask the nurse how to check under the band, and how often to change the lining. {pending}",
+        "Some families prefer the cooler months from October to February, when the head band is easier to wear. The price is a few missed school days. Weigh the two with the surgeon.",
+      ],
+    },
+    {
+      heading: "Power cuts and the night routine",
+      paragraphs: [
+        "A night with no fan is a trial for anyone in a head band. Check your power backup before the date. A battery fan, an inverter or a cooler that runs from a generator is reasonable. Keep a damp cloth to wipe the face, and keep the pillow clean and dry.",
+        "Write the night routine on a card: when to give any medicine, when to check the dressing and which signs mean a call. Keep the clinic's number on the card.",
+      ],
+    },
+    {
+      heading: "Scooters, helmets and travel",
+      paragraphs: [
+        "A scooter ride is a normal trip for many families, and a child often sits in front of or behind a parent. After surgery, a bandaged ear on a scooter is exposed to wind, dust and knocks. Use a car or a cab for the first week, and ask when a helmet is allowed. A helmet strap and padding press right on the ear. {pending}",
+        "Adults who ride to work should ask the same questions. A few days off, and then a ride in a car pool, may be needed.",
+      ],
+    },
+    {
+      heading: "Consent and talking to the child",
+      paragraphs: [
+        "Consent and a guardian's role are the surgeon's decision, made with the facility and the family. Ask how the surgeon speaks to a child, and how they handle a child who is afraid on the day. Expect the surgeon to want to see the child alone for a short time, and a parent for the rest.",
+        "At home, give the child honest information in simple words. Say how long the head band stays, what it feels like and what they can and cannot do.",
+      ],
+    },
+    {
+      heading: "Comparing Kanpur with Lucknow",
+      paragraphs: [
+        "A second opinion in Lucknow is a short trip away. Compare the method, the anaesthesia and the follow-up plan, line by line. Ask how many visits are included, and where dressings are checked. For a child, a shorter trip for each visit is a strong reason to stay close to home.",
+        "If you choose Lucknow, ask whether a Kanpur doctor can check the dressing between visits and call the surgeon if needed.",
+      ],
+    },
+    {
+      heading: "Preparing a child for the day",
+      paragraphs: [
+        "Explain the plan in simple words a few days before. Say that there will be a sleep, a dressing and a head band, and that a parent will be close. Pack a favourite toy and a soft cap or scarf to wear home. Avoid scaring a child with stories, and avoid promising that nothing will hurt. Tell the child the truth in a gentle way.",
+      ],
+    },
+  ],
+};
+
+const newOtFaqs: FaqRow[] = [
+  faqRow(T, "gurgaon", "ot-gur-swim", 20, "When can my child swim again?", "The surgeon sets the date, often after several weeks. Ask for dates for swimming, football and other sport. {pending}"),
+  faqRow(T, "gurgaon", "ot-gur-adult", 21, "I am an adult with long hair. Can I hide the head band?", "Hair and a cap help, but ask the surgeon how to keep the dressing and the skin clean and dry."),
+  faqRow(T, "gurgaon", "ot-gur-consent", 22, "Who decides on consent for a child?", "The surgeon decides the process with the facility and the family. Ask the clinic for its steps in writing."),
+  faqRow(T, "gurgaon", "ot-gur-headset", 23, "When can I use earphones or a headset?", "Ask the surgeon. Earphones press on the ear, and the date varies. {pending}"),
+  faqRow(T, "lucknow", "ot-lko-earring", 20, "When can I wear earrings again?", "Ask the surgeon. Studs usually come before heavy earrings, and a healing ear should not be pierced again."),
+  faqRow(T, "lucknow", "ot-lko-winter", 21, "Is the winter break a good time?", "A cool month suits a head band, but colds and fog matter. Ask the surgeon about winter dates. {pending}"),
+  faqRow(T, "lucknow", "ot-lko-district", 22, "We live in Sitapur. Do we need to stay in Lucknow?", "A night near the facility is easier than a long road with a bandaged child. Ask the facility about options and cost."),
+  faqRow(T, "lucknow", "ot-lko-consent", 23, "How is a child's consent handled?", "It is the surgeon's decision, made with the facility and the family. Ask each clinic to describe its process."),
+  faqRow(T, "kanpur", "ot-knp-heat", 20, "Is the summer break too hot for a head band?", "It can be. Ask about cotton lining, skin checks and a cooler month. {pending}"),
+  faqRow(T, "kanpur", "ot-knp-power", 21, "What if the power goes out at night?", "Plan a battery fan or an inverter, and keep the dressing clean and dry. Keep the clinic number on a card."),
+  faqRow(T, "kanpur", "ot-knp-scooter", 22, "Can my child sit on the scooter?", "Not in the first week. Use a car, and ask the surgeon about a helmet and when."),
+  faqRow(T, "kanpur", "ot-knp-school", 23, "What do we tell the school?", "Tell the class teacher about the operation, the head band and the sport pause. Prepare a short true answer with your child."),
+];
+
 export const otoplasty: PlasticTopic = {
   kind: "pillar",
   treatment: {
@@ -491,6 +789,6 @@ export const otoplasty: PlasticTopic = {
     images: { hero: {}, operation: {}, recovery: {}, card: {} },
   },
   costLines: otCosts,
-  faqs,
-  cityPages: [otDelhi],
+  faqs: [...faqs, ...newOtFaqs],
+  cityPages: [otDelhi, otGurgaon, otLucknow, otKanpur],
 };

@@ -488,10 +488,10 @@ const acneKanpur: CityTreatmentPage = {
   seoTitle: "Acne Treatment in Kanpur: Cost, Timeline, Risks",
   h1: "Acne treatment in Kanpur",
   metaDescription: "Acne treatment in Kanpur: course cost, number of visits, side effects, and follow-up planning for patients from Unnao and nearby towns.",
-  intro: "Acne treatment in Kanpur is a course of visits over months. The local price range is {tbc} until quotes are collected. No partner facility is confirmed in Kanpur yet, so this page also covers the choice between Kanpur and Lucknow and what that means for repeat visits.",
+  intro: "Acne treatment in Kanpur is a course of visits over months. The local price range is {tbc} until quotes are collected. Kanpur has no confirmed partner facility yet, so this page also covers the choice between Kanpur and Lucknow and what that means for the monthly reviews.",
   includes: { followups: "varies", aftercare: "varies" },
   facilities: {
-    intro: "No partner facility is confirmed in Kanpur, and Lucknow is the nearest other city we cover. If care is in Lucknow we will say so at the top of this page and give the trip time. Until then this page shows how a plan is made and what to check.",
+    intro: "Kanpur has no confirmed partner facility, and Lucknow is the closest other city on our list. Should acne care be in Lucknow, the top of this page will say so and give the trip time. For now the page shows how an acne plan is built and what to check.",
     partners: [{ type: "Dermatology clinic or hospital outpatient department in Kanpur (to be confirmed)", count: null }],
     accreditation: null,
     checks: [
@@ -504,41 +504,41 @@ const acneKanpur: CityTreatmentPage = {
   },
   travel: {
     intro: "For acne, the Kanpur question is simple: can most reviews be in Kanpur, and which, if any, need a trip to Lucknow. Settle that before you start.",
-    airport: "Kanpur civil airport and Lucknow airport (service and schedules to be verified)",
-    station: "Kanpur Central, and Charbagh in Lucknow (to be verified)",
-    stayDays: "Same day for Kanpur visits. A Lucknow visit is a day trip",
-    metro: "Kanpur has a metro line that is partly open, and the part open and the route are to be checked against any facility. {sample} After a peel, a cab is easier on the skin than a crowded vehicle.",
+    airport: "Kanpur civil airport or Lucknow airport; flights and timings still to be checked",
+    station: "Kanpur Central, or Charbagh for Lucknow reviews (still to be checked)",
+    stayDays: "Same day for reviews in Kanpur. A Lucknow review is a day trip",
+    metro: "Part of the Kanpur metro line is open, and the stations and route must be compared with any facility's address. {sample} After a peel, a cab is gentler on the skin than a packed coach.",
     roadTimes: [
-      { from: "Unnao", time: "30 to 60 min", tip: "Close enough for a same-day review" },
-      { from: "Kanpur Dehat", time: "40 to 80 min", tip: "An early slot avoids afternoon heat" },
+      { from: "Unnao", time: "30 to 60 min", tip: "Near enough for a review and a same-day return" },
+      { from: "Kanpur Dehat", time: "40 to 80 min", tip: "Morning reviews keep you off the road in the afternoon heat" },
       { from: "Fatehpur", time: "70 to 110 min", tip: "Ask for a longer gap between reviews if the doctor agrees" },
-      { from: "Lucknow", time: "100 to 150 min", tip: "The other city we cover. Compare the trip before you book" },
+      { from: "Lucknow", time: "100 to 150 min", tip: "The closest other city on our list. Compare the trip before you book" },
     ],
-    privacyNote: "In a mid-sized city many people know each other. A quiet slot and discreet messages are reasonable requests, and the clinic should not print the treatment on any message.",
-    mapCaption: "Travel into Kanpur from nearby towns, and the road to Lucknow, no building shown.",
+    privacyNote: "Kanpur is mid-sized and people often know each other. With reviews every few weeks, a quiet slot and discreet messages are reasonable requests, and the clinic should not print the treatment on any message.",
+    mapCaption: "Roads into Kanpur from the surrounding towns, and the road to Lucknow, with no building marked.",
   },
   localContext: [
     { text: "NEEDS REAL DATA: whether any partner facility exists in Kanpur for dermatology", source: "", asOf: "" },
     { text: "NEEDS REAL DATA: Kanpur road time to Lucknow, from a map with a date", source: "", asOf: "" },
     { text: "NEEDS REAL DATA: Kanpur air quality record (public CPCB station data) and tap water quality", source: "", asOf: "" },
   ],
-  usefulness: "For readers in Kanpur and nearby towns weighing whether to treat acne locally or travel to Lucknow, with notes on follow-up trips, industrial dust questions and cold winters.",
+  usefulness: "Written for people around Kanpur weighing whether to treat acne locally or travel to Lucknow, with notes on follow-up trips, industrial dust questions and cold winters.",
   localCopy: [
     "The first question in Kanpur is whether follow-ups happen in Kanpur or need a trip to Lucknow.",
-    "Kanpur is an industrial city and people ask about dust. No claim is made that it causes acne.",
+    "Industry around Kanpur leads people to ask about dust. No claim is made that it causes acne.",
     "A dermatologist in another city can write a plan a Kanpur doctor can follow.",
   ],
   localNotes: [
     { heading: "Kanpur or Lucknow", text: "If the first visit is in Lucknow, ask whether later reviews can be in Kanpur, with the plan shared by letter or phone. Many acne plans need the dermatologist's eye only at a few points." },
-    { heading: "Dust and industrial air", text: "Kanpur is known as an industrial city, and people ask whether dust affects their skin. Whether it matters for your acne is a question for the reviewing dermatologist. We make no claim here. {pending}" },
+    { heading: "Dust and industrial air", text: "Dust from the city's industry prompts the question of whether it affects skin. Whether it matters for your acne is a question for the reviewing dermatologist. We make no claim here. {pending}" },
     { heading: "Winter cold and dry months", text: "Winters here are cold and dry, which can make acne creams harsher. Say so at the review so the doctor can adjust the routine, and ask about a moisturiser." },
-    { heading: "Language", text: "Hindi and Hinglish are common in clinics. Ask for the written plan in the language you read most easily, and for the names of medicines spelled out in a way you can show a local chemist." },
+    { heading: "Language", text: "Clinics here work in Hindi and Hinglish. Ask for the written acne plan in the language you read most easily, and for the names of medicines spelled out in a way you can show a local chemist." },
   ],
   sections: [
     {
       heading: "Do I have to go to Lucknow?",
       paragraphs: [
-        "That depends on whether a facility in Kanpur provides acne care, and none is confirmed yet. If a plan is made in Lucknow, the useful question is how often you must return. A good plan uses the specialist where the specialist is needed and a local doctor for simple reviews.",
+        "It turns on whether any Kanpur facility gives acne care, and none is confirmed. If a plan is made in Lucknow, the useful question is how often you must return. A good plan uses the specialist where the specialist is needed and a local doctor for simple reviews.",
         "Ask how many visits are for procedures, such as peels, and how many are simple checks. Peels need to be done where the equipment and trained staff are. Cream reviews often can be shared with a Kanpur doctor if the plan is written down.",
       ],
     },
@@ -552,13 +552,13 @@ const acneKanpur: CityTreatmentPage = {
     {
       heading: "Cold winters and hot, dusty summers",
       paragraphs: [
-        "Kanpur has cold winters and hot summers. Cold air dries skin and acne creams can sting more, while summer heat and dust bring sweat and a wish to wash often. Washing too often can irritate acne-prone skin, so ask the doctor how often is right for you.",
+        "Winters in Kanpur are cold and summers are hot. Cold air dries skin and acne creams can sting more, while summer heat and dust bring sweat and a wish to wash often. Washing too often can irritate acne-prone skin, so ask the doctor how often is right for you.",
       ],
     },
     {
       heading: "Water and washing",
       paragraphs: [
-        "Water supply in the city mixes the river, piped supply and groundwater, and hardness differs by neighbourhood. We do not claim that water causes acne. If skin feels tight after washing, tell the doctor, and avoid adding scrubs or home remedies.",
+        "Kanpur's water comes from the river, the piped supply and groundwater, and hardness differs by neighbourhood. We do not claim that water causes acne. If skin feels tight after washing, tell the doctor, and avoid adding scrubs or home remedies.",
       ],
     },
     {

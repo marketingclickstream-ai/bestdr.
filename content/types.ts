@@ -492,6 +492,7 @@ export interface SiteData {
  * "reviewer-plastic-surgeon" or the legacy "sample-reviewer"; both resolve to an unassigned placeholder and show
  * "Medical review is pending". Never write a credential in a post body.
  */
+/** Release 5: every plastic procedure is a "pillar". "cost-only" is kept as a type so older files compile; PLASTIC_COST_ONLY_SLUGS is empty. */
 export type PlasticTopicKind = "pillar" | "cost-only";
 
 export interface PlasticTopic {

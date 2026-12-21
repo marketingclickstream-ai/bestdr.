@@ -2,6 +2,7 @@ import type { CityTreatmentPage, CostLine, IncludeKey, IncludeState } from "./ty
 import { cities } from "./cities";
 import { treatments } from "./treatments";
 import { skinHairTreatments } from "./skin-hair";
+import { plasticTreatments } from "./plastic";
 import { gynecomastiaDelhi, gynecomastiaKanpur, gynecomastiaLucknow, liposuctionDelhi, liposuctionGurgaon, liposuctionKanpur, liposuctionLucknow } from "./city-pages";
 
 const unknown: Partial<Record<IncludeKey, IncludeState>> = {
@@ -96,6 +97,11 @@ for (const topic of skinHairTreatments) {
   for (const p of topic.cityPages) written[`${p.treatmentSlug}/${p.citySlug}`] = p;
 }
 
+// Plastic surgery pillars (release 4 and 5): written city pages merged by "treatment/city". A page for a pair that is not allowed is ignored later by normalizeSite.
+for (const topic of plasticTreatments) {
+  for (const p of topic.cityPages) written[`${p.treatmentSlug}/${p.citySlug}`] = p;
+}
+
 export const pages: CityTreatmentPage[] = treatments.flatMap((t) =>
   cities.map((c) => written[`${t.slug}/${c.slug}`] ?? placeholder(t.slug, c.slug)),
 );
@@ -119,6 +125,7 @@ const lipoLine = (position: number, component: string, minInr: number, maxInr: n
 
 export const costs: CostLine[] = [
   ...skinHairTreatments.flatMap((t) => t.costLines),
+  ...plasticTreatments.flatMap((t) => t.costLines),
   ...gynFees.map(([p, c, n]) => gynLine("gurgaon", p, c, n)),
   ...gynFees.map(([p, c, n]) => gynLine(null, p, c, n)),
   lipoLine(1, "One area, such as the abdomen or the arms", 60000, 80000, "How much fat, and how elastic the skin is"),

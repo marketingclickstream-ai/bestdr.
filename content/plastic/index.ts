@@ -5,13 +5,22 @@ import { breastAugmentation } from "./breast-augmentation";
 import { breastReduction } from "./breast-reduction";
 import { blepharoplasty } from "./blepharoplasty";
 import { otoplasty } from "./otoplasty";
-import { plasticCostOnlyTopics } from "./cost-only";
+import { armLift } from "./arm-lift";
+import { thighLift } from "./thigh-lift";
+import { neckLift } from "./neck-lift";
+import { browLift } from "./brow-lift";
+import { bodyLift } from "./body-lift";
+import { scarRevision } from "./scar-revision";
+import { facelift } from "./facelift";
+import { chinAugmentation } from "./chin-augmentation";
+import { cheekAugmentation } from "./cheek-augmentation";
+import { breastLift } from "./breast-lift";
+import { mommyMakeover } from "./mommy-makeover";
+import { earlobeRepair } from "./earlobe-repair";
 
 /**
- * Six pillars (hub, national cost page, written city pages for the approved pairs only) and six cost-only topics
- * (national cost page, no hub, no city pages). One entry per slug, as the contract in content/types.ts asks.
- * City pages written here: breast-augmentation, tummy-tuck, rhinoplasty and breast-reduction in Kanpur and Lucknow;
- * otoplasty in Delhi; blepharoplasty in Delhi and Gurgaon.
+ * Release 5: eighteen pillars (hub, national cost page, one city page in each of Delhi, Gurgaon, Lucknow and Kanpur).
+ * One entry per slug, as the contract in content/types.ts asks. Slugs and menu groups live in content/slugs.ts.
  */
 export const plasticTreatments: PlasticTopic[] = [
   tummyTuck,
@@ -20,5 +29,16 @@ export const plasticTreatments: PlasticTopic[] = [
   breastReduction,
   blepharoplasty,
   otoplasty,
-  ...plasticCostOnlyTopics,
+  armLift,
+  thighLift,
+  neckLift,
+  browLift,
+  bodyLift,
+  scarRevision,
+  facelift,
+  chinAugmentation,
+  cheekAugmentation,
+  breastLift,
+  mommyMakeover,
+  earlobeRepair,
 ];

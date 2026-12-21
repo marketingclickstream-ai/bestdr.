@@ -549,6 +549,206 @@ const faqs: FaqRow[] = [
   faqRow(T, "gurgaon", "bl-ggn-delhi", 23, "I live in Delhi. Can the stitch visit be near home?", "Ask the surgeon. A written plan and photographs can help a doctor near home. Delhi is the nearest other city we cover."),
 ];
 
+// ------------------------------------------------------------------ Lucknow and Kanpur city pages (release 5)
+const blLucknow: CityTreatmentPage = {
+  ...cityBase(T, "lucknow"),
+  seoTitle: "Blepharoplasty in Lucknow: Cost, Recovery, Risks",
+  h1: "Blepharoplasty in Lucknow",
+  metaDescription: "Blepharoplasty in Lucknow: sample cost lines, the eye-specialist route, kajal and surma questions, winter fog, and travel from the districts.",
+  intro: "The sample total for blepharoplasty in Lucknow depends on which lids are treated, whether fat is moved and the facility. No price is shown because no partner facility is confirmed. Lucknow questions are specific: whether an eye specialist should check first, what to do about kajal and surma, and how to get a person with swollen eyes home from a district town.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Lucknow yet. Eyelid surgery is usually a day-care operation under local anaesthesia with sedation, in a unit with an operating theatre and a doctor trained to handle the eye area. Lucknow has a strong tradition of eye care, so ask whether your surgeon works with an eye specialist.",
+    partners: [{ type: "Day-care facility with a theatre in Lucknow (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "An eye check before surgery", why: "Dry eye, glaucoma and cataract change the plan", ask: "Will an eye specialist check my eyes and pressure before you operate?" },
+      { check: "A plan for sore or blurred vision", why: "Eye problems after surgery need a specialist fast", ask: "Who do I see on the same day if my vision changes?" },
+      { check: "Written steps for stitch removal", why: "Patients from the districts need a fixed day", ask: "On which day are stitches removed, and can a local doctor do it?" },
+    ],
+  },
+  travel: {
+    intro: "Lucknow draws patients from Barabanki, Unnao, Sitapur, Raebareli and Hardoi. Eyelid surgery is a day case, so the usual question is the trip home with eyes that are swollen, sore in the light and watering, followed by a return for stitch removal about a week later.",
+    airport: "Chaudhary Charan Singh International Airport, Amausi (to be verified)",
+    station: "Lucknow Charbagh, and Lucknow Junction (Gomti Nagar is also used, to be verified)",
+    stayDays: "To be confirmed by the partner. A same-day return is common for eyelid surgery {pending}",
+    metro: "Lucknow has a metro line on a north to south route (to be verified). Swollen eyes make bright stations and stairs difficult, so use a cab or a family car for the first days.",
+    roadTimes: [
+      { from: "Barabanki", time: "40 to 80 min", tip: "A same-day trip home is workable, with sunglasses and a companion" },
+      { from: "Unnao", time: "60 to 100 min", tip: "Plan the stitch visit for a morning when the road is clear" },
+      { from: "Sitapur", time: "90 to 150 min", tip: "Ask whether a local doctor can remove stitches and send a photograph" },
+      { from: "Hardoi", time: "100 to 160 min", tip: "Consider a night in Lucknow after surgery if the road is long" },
+    ],
+    privacyNote: "Swollen eyes are hard to hide. Many patients plan a week at home in Lucknow with a relative, and tell neighbours that it is a minor eye operation.",
+    mapCaption: "Travel into Lucknow from nearby towns and districts, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Lucknow day-care facility, if any, will do blepharoplasty, and its type", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: whether Lucknow eye centres co-manage patients before eyelid surgery", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: Lucknow winter fog days (public weather records, month)", source: "", asOf: "" },
+  ],
+  usefulness: "For Lucknow and district patients who want to know how an eye check fits in, what to do about kajal, surma and eye drops, and how a day-care operation and a stitch visit fit the family calendar.",
+  localCopy: [
+    "A Lucknow plan often starts with an ophthalmologist's note on heavy lids that cut the field of view.",
+    "Kajal and surma are part of daily life for many families and need a clear rule during healing.",
+    "Close embroidery work and reading in dim light are common reasons that people notice drooping lids.",
+  ],
+  localNotes: [
+    { heading: "Kajal, surma and eye drops", text: "Many households apply kajal or surma to the lid margin, including on children. Near healing lids, ask your surgeon when it is allowed to restart. Homemade kajal is a risk for infection, and no one should use it near a wound." },
+    { heading: "Hooded lids and the field of view", text: "Older adults often notice that heavy lids block the upper view. An eye specialist can test the field of view, and the report may help if an insurer asks about a functional reason. Check your policy wording. {pending}" },
+    { heading: "Winter fog and the drive home", text: "Lucknow has foggy winter mornings, and a swollen-eyed patient is a poor navigator in them. Choose a day with clear weather if the trip is long." },
+    { heading: "A relative at the first review", text: "Bring a relative who can drive and who can hear the instructions with you, since you will be sleepy and your eyes will be tired." },
+  ],
+  sections: [
+    {
+      heading: "Starting with an eye check",
+      paragraphs: [
+        "In Lucknow many patients see an eye doctor first, often for tired eyes, headaches or difficulty with close work. If that doctor notes that heavy upper lids cover part of the view, the same doctor can write a short report. A plastic surgeon then plans surgery, and may ask for a field-of-view test.",
+        "If you have dry eye, glaucoma or a recent cataract operation, say so. The surgeon may delay the operation or change the plan, and an eye specialist may co-manage you.",
+      ],
+    },
+    {
+      heading: "What changes with kajal and make-up",
+      paragraphs: [
+        "Kajal and surma are in daily use for many families. They go on the inner rim of the lid, close to the surgical area, and mix with tears. Surgeons usually ask patients to avoid all eye make-up for some weeks. Ask exactly when you may restart, and which brands or products you may use. {pending}",
+        "A good rule is to buy a fresh pencil after surgery, and to avoid shared kajal from the household. A pot that others have dipped into carries germs.",
+      ],
+    },
+    {
+      heading: "The day of surgery and the first week",
+      paragraphs: [
+        "A day-care operation usually has you home by evening. You will have cold packs to apply, drops or ointment to use, and instructions to sleep with your head raised. Bruising and swelling are worst in the first days. Use sunglasses outdoors, and avoid dusty places on the road.",
+        "Lucknow families are close, and visits from relatives are common in the first week. Ask people to wait. Rest and cold packs matter more than conversation.",
+      ],
+    },
+    {
+      heading: "Coming from a district town",
+      paragraphs: [
+        "A patient from Sitapur or Hardoi has a longer trip for stitch removal than the operation itself. Ask whether a doctor near home can remove stitches, and whether the surgeon will advise by photograph. A stay in Lucknow for the first night is easier than a long road with sore eyes.",
+        "Write down who to call if the eye is painful, if vision becomes blurry, or if swelling is heavy on one side. These need a doctor the same day.",
+      ],
+    },
+    {
+      heading: "Festivals, weddings and photographs",
+      paragraphs: [
+        "Eid, Diwali and the wedding months fill the calendar, and photographs matter. Eyelid swelling and bruises fade over weeks, and a final shape appears over months. If you have an event, plan the operation well before it, and give yourself spare weeks. {pending}",
+        "A surgeon can say what bruising to expect, but not when it will clear on a given face. A buffer protects you.",
+      ],
+    },
+    {
+      heading: "Questions for the surgeon",
+      paragraphs: [
+        "Ask which lids will be treated and why, how much skin and fat will be removed, and where the scars will lie. Ask about dry eye, since lids that close less well can leave the eye dry for a while. Ask how you will be reached if you have pain at night, and what the plan is if the lids look uneven. Keep the answers in a notebook.",
+      ],
+    },
+  ],
+};
+
+const blKanpur: CityTreatmentPage = {
+  ...cityBase(T, "kanpur"),
+  seoTitle: "Blepharoplasty in Kanpur: Cost, Recovery, Risks",
+  h1: "Blepharoplasty in Kanpur",
+  metaDescription: "Blepharoplasty in Kanpur: sample cost lines, workshop dust and loo winds on healing eyes, shop and market hours, and travel from Unnao and Kanpur Dehat.",
+  intro: "The sample total for blepharoplasty in Kanpur depends on which lids are treated, whether fat is moved and the facility. No price is shown because no partner facility is confirmed. Kanpur patients often work in shops, workshops or schools, and dust, hot dry wind and long hours outdoors decide how soon they can return.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Kanpur yet. Eyelid surgery is a day-care operation, so a unit with a theatre and a trained anaesthetist is enough, but the unit should be close to an eye specialist for an emergency.",
+    partners: [{ type: "Day-care facility with a theatre in Kanpur (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "Distance to an eye emergency service", why: "A sudden vision change after surgery needs fast care", ask: "If my vision blurs at night, where do I go and who sees me?" },
+      { check: "Blood pressure and sugar control", why: "Older patients often have both conditions", ask: "Do I need my physician's note before surgery, and what readings do you need?" },
+      { check: "Dust advice in writing", why: "Kanpur's workshops and roads are dusty", ask: "What do I do when I must leave home in the first week?" },
+    ],
+  },
+  travel: {
+    intro: "Most Kanpur patients live in the city or in Unnao and Kanpur Dehat. The trip home after eyelid surgery is short, and a return a week later is for stitches. The road is the problem: dust, sun glare and two-wheelers weaving through traffic.",
+    airport: "Kanpur Airport at Chakeri has limited services (to be verified). Many travellers use Lucknow airport",
+    station: "Kanpur Central",
+    stayDays: "To be confirmed by the partner. A same-day return is common for eyelid surgery {pending}",
+    metro: "Kanpur has a metro line that covers part of the city (to be verified). A cab or a family car is easier, since a swollen-eyed patient should not ride pillion.",
+    roadTimes: [
+      { from: "Unnao", time: "40 to 80 min", tip: "Travel with a companion and wear dark glasses and a clean cloth over the dressing area" },
+      { from: "Kanpur Dehat", time: "60 to 120 min", tip: "Ask whether the stitch visit can be near home" },
+      { from: "Lucknow", time: "90 to 150 min", tip: "Compare Lucknow options and the follow-up plan before you decide" },
+      { from: "Fatehpur", time: "90 to 150 min", tip: "Plan a night in Kanpur after surgery" },
+    ],
+    privacyNote: "In a city where many people know each other's business, swollen eyes get noticed. A week of leave and a simple explanation at the shop keep it low key.",
+    mapCaption: "Travel into Kanpur from nearby towns, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Kanpur day-care facility, if any, will do blepharoplasty, and its type", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: Kanpur dust and air quality by month (public CPCB data) and summer wind and temperature figures", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: whether a Kanpur eye specialist co-manages cosmetic eyelid patients", source: "", asOf: "" },
+  ],
+  usefulness: "For Kanpur and district patients who work outdoors, in shops or in workshops, and need to know how dust, hot wind and long hours change a plan for eyelid surgery, and what to ask about an eye emergency.",
+  localCopy: [
+    "A Kanpur patient is often a shop or workshop owner who cannot close for two weeks.",
+    "Dust and the hot dry loo wind dry the eye surface, which matters most in the first week.",
+    "The city's older residents ask first about blood pressure and sugar before they ask about the lid.",
+  ],
+  localNotes: [
+    { heading: "Shop hours and the market", text: "Many patients run a shop or a stall. Plan a week away and ask a family member to cover the counter. Dust from the road and a crowd of customers are a poor match for healing lids." },
+    { heading: "Loo winds and dry eyes", text: "In May and June, the hot dry wind dries the eyes. Lubricating drops, dark glasses and staying indoors in the afternoon are the usual advice. Ask your surgeon for your plan. {pending}" },
+    { heading: "Workshop dust and smoke", text: "Industrial dust and smoke are common in parts of Kanpur. A fine particle in a healing eye is a real worry. Avoid the workshop floor until the surgeon says yes." },
+    { heading: "Blood pressure and sugar", text: "Older patients often take medicines for blood pressure or diabetes. Bring your list, and ask which to continue on the morning of surgery." },
+  ],
+  sections: [
+    {
+      heading: "A week away from the shop",
+      paragraphs: [
+        "A shop in a Kanpur market opens early and closes late. The owner who has a lid operation usually wants to be back at the counter in a day or two. That is often too soon: swelling and bruising around the eyes peak in the first days, and bright light and dust are uncomfortable. A week of rest at home is the usual planning figure. {pending}",
+        "Ask a relative to cover for you, and tell your regular customers that you will be away. Plan a half day when you return, and keep sunglasses at the counter.",
+      ],
+    },
+    {
+      heading: "Heat, dust and the eye surface",
+      paragraphs: [
+        "In April and May, Kanpur has hot days with dry winds, and in the dry season, dust is in the air most of the time. A healing lid does not close as well, and the eye surface dries. The usual advice is a lubricating drop on a schedule, dark wrap-around glasses and staying indoors in the afternoon. Ask the surgeon or an eye doctor which drops are right. {pending}",
+        "A fan blowing straight at the face is a surprise problem. Point it away from your head at night.",
+      ],
+    },
+    {
+      heading: "Old age, medicines and checks",
+      paragraphs: [
+        "Older Kanpur patients often come for heavy upper lids that narrow the view while reading or driving. They often take medicines for blood pressure or sugar. The surgeon will ask for recent blood tests, and the anaesthetist will want to know about every tablet. A list of your medicines on paper, with doses, saves time.",
+        "Blood-thinning tablets matter, because bruising and bleeding risk go up. Do not stop any on your own. Ask your physician and the surgeon together.",
+      ],
+    },
+    {
+      heading: "Two-wheelers and the ride home",
+      paragraphs: [
+        "A two-wheeler is the usual vehicle in Kanpur, and it is the wrong choice for the first week. Wind and grit reach the eyes, and swollen lids reduce vision. Travel in a closed car or cab with someone beside you. Ask the surgeon when you can drive yourself.",
+        "For the stitch visit, wear dark glasses and carry a clean handkerchief. Do not rub the eyes. Rubbing a healing lid is the quickest way to cause a problem.",
+      ],
+    },
+    {
+      heading: "Comparing Kanpur with Lucknow",
+      paragraphs: [
+        "Some Kanpur patients consult in Lucknow for a second opinion, because it is not far and has many specialists. Compare the same lids, the same anaesthesia and the same follow-up. Ask how stitches will be removed and where, since a trip to Lucknow for stitch removal is a long day.",
+        "If you choose Lucknow, ask whether a Kanpur doctor can remove stitches. If you choose Kanpur, ask about an eye emergency pathway at night.",
+      ],
+    },
+    {
+      heading: "Planning around festivals and weddings",
+      paragraphs: [
+        "Kanpur families plan events months ahead, and eyelid bruising is hard to hide. Choose a date that leaves at least several weeks before any big function, and add spare days. Sunglasses help in public but they are not a substitute for time. Ask the surgeon how long bruises last for your skin, and how to cover them with make-up when it is allowed.",
+      ],
+    },
+  ],
+};
+
+const newBlFaqs: FaqRow[] = [
+  faqRow(T, "lucknow", "bl-lko-kajal", 20, "When can I apply kajal or surma again?", "Ask your surgeon. Many advise avoiding all eye make-up for weeks, and a fresh pencil is a better choice than a shared pot. {pending}"),
+  faqRow(T, "lucknow", "bl-lko-eyecheck", 21, "Do I need an eye specialist before surgery?", "Often it helps, especially for dry eye, glaucoma or a past eye operation. Ask your surgeon who will examine your eyes."),
+  faqRow(T, "lucknow", "bl-lko-district", 22, "I live in Sitapur. Can a local doctor remove the stitches?", "Sometimes. Ask the surgeon in advance and get written steps and a number to call. A photograph can help."),
+  faqRow(T, "lucknow", "bl-lko-insurance", 23, "Can heavy lids be covered by insurance?", "Some policies review a functional case with a field-of-view test. Appearance alone is usually excluded. Ask in writing."),
+  faqRow(T, "kanpur", "bl-knp-shop", 20, "I run a shop. When can I return?", "A week at home is a common plan, and a half day on return, but the surgeon decides. {pending}"),
+  faqRow(T, "kanpur", "bl-knp-dust", 21, "How do I protect my eyes from dust and hot wind?", "Use dark wrap-around glasses, stay indoors in the afternoon and use the drops your surgeon gives. Do not rub your eyes."),
+  faqRow(T, "kanpur", "bl-knp-bp", 22, "I take medicine for blood pressure and sugar. Does it matter?", "Yes. Bring a list and recent tests. Ask your physician and the surgeon before you stop or change any tablet."),
+  faqRow(T, "kanpur", "bl-knp-two", 23, "Can I ride my scooter home?", "No. Travel in a closed car with a companion in the first week, and ask the surgeon when you can ride. {pending}"),
+];
+
 export const blepharoplasty: PlasticTopic = {
   kind: "pillar",
   treatment: {
@@ -566,6 +766,6 @@ export const blepharoplasty: PlasticTopic = {
     images: { hero: {}, operation: {}, recovery: {}, card: {} },
   },
   costLines: blCosts,
-  faqs,
-  cityPages: [blDelhi, blGurgaon],
+  faqs: [...faqs, ...newBlFaqs],
+  cityPages: [blDelhi, blGurgaon, blLucknow, blKanpur],
 };

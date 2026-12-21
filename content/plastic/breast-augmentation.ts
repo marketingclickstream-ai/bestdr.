@@ -551,6 +551,206 @@ const faqs: FaqRow[] = [
   faqRow(T, "lucknow", "ba-lko-privacy", 23, "How is my privacy protected?", "Ask the facility how it handles calls, messages and receipts, and who can see your photographs."),
 ];
 
+// ------------------------------------------------------------------ Delhi and Gurgaon city pages (release 5)
+const baDelhi: CityTreatmentPage = {
+  ...cityBase(T, "delhi"),
+  seoTitle: "Breast Augmentation in Delhi: Cost, Recovery",
+  h1: "Breast augmentation in Delhi",
+  metaDescription: "Breast augmentation in Delhi: sample cost lines, implant records and imaging for check-ups, recovering from a PG or flat, and NCR travel.",
+  intro: "The sample total for breast augmentation in Delhi depends on the approach, whether implants or fat transfer are used, and the facility. No price is shown because no partner facility is confirmed. Delhi adds two questions that smaller cities rarely raise: who looks after a woman living alone in a rented room, and where long-term implant check-ups will be done.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Delhi yet. Breast augmentation needs an operating theatre, a trained anaesthetist and a recovery area, and many Delhi clinics advertise it. Ask which setting is yours and who is present if something goes wrong.",
+    partners: [{ type: "Hospital or day-care unit with a theatre in Delhi (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "A device record you can keep", why: "Implants are devices and need a record for the years ahead", ask: "Will I get a card with the type, size and batch of my implants, and a copy of my operation notes?" },
+      { check: "Imaging for later check-ups", why: "Delhi has many scan centres, and not all have experience with implants", ask: "Which scan do you advise for follow-up, and which centre knows implants?" },
+      { check: "A female staff member present", why: "Many patients ask for this at examinations", ask: "Can a female nurse or doctor be present at every examination and photograph?" },
+    ],
+  },
+  travel: {
+    intro: "Delhi attracts working women and students from other states who live in rented rooms or shared flats, as well as families from the NCR towns. The practical question is the trip home after surgery and who is there when the first night is uncomfortable.",
+    airport: "Indira Gandhi International Airport (to be verified for terminal and road time to your hospital)",
+    station: "New Delhi, Old Delhi, Hazrat Nizamuddin and Anand Vihar stations serve different directions",
+    stayDays: "To be confirmed by the partner. Many breast augmentation patients go home the same day or after one night {pending}",
+    metro: "The Delhi Metro has a coach reserved for women, which helps in crowds. After surgery a cab is easier, because reaching for a handle with raised arms hurts.",
+    roadTimes: [
+      { from: "Noida", time: "45 to 90 min", tip: "Plan the first review for a time when a family member can travel with you" },
+      { from: "Ghaziabad", time: "50 to 100 min", tip: "Ask for a written wound plan so that a local doctor can help in between" },
+      { from: "Faridabad", time: "45 to 90 min", tip: "A cab with a seat belt cushion is more comfortable than a shared auto" },
+      { from: "Gurgaon", time: "40 to 90 min", tip: "Book mid-day visits to avoid the NH48 queues" },
+    ],
+    privacyNote: "Delhi lets a woman keep an operation private, but a wrong word to a landlord or a flatmate can spread. Choose one person you trust and ask the hospital not to name the procedure in text messages.",
+    mapCaption: "Travel into Delhi from the NCR towns and from the stations, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Delhi hospital or day-care unit, if any, will do breast augmentation for partner patients", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: which Delhi imaging centres report breast implant scans, and the usual waiting time", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: summer and winter conditions for wearing a surgical bra (public temperature data, month)", source: "", asOf: "" },
+  ],
+  usefulness: "For women in Delhi and the NCR who live away from family, work in the city or study there, and want to know how to plan a recovery on their own, how to choose between implants and fat transfer, and how to keep the records an implant needs.",
+  localCopy: [
+    "A Delhi plan starts with who is in the room on the first night, because many women live alone or in a shared flat.",
+    "The city has many scan centres and few that routinely read implant imaging, so the follow-up plan is part of the choice.",
+    "Delhi's clinic culture means second opinions are easy and the same questions work at each one.",
+  ],
+  localNotes: [
+    { heading: "Living in a PG or a shared flat", text: "Paying-guest rooms and shared flats rarely suit a patient who cannot lift her arms. Ask whether you can stay with a relative for the first week, or in a service apartment with a helper. Tell the landlord only what you choose to." },
+    { heading: "Implants and the card", text: "Ask for a card with the implant type, size and batch, and a copy of the operation note. You will need them in a different city or country. We name no implant maker. {tbc}" },
+    { heading: "Summer heat and the bra", text: "A surgical bra is worn for weeks. In the Delhi summer it is hot and the skin under it can get a rash. Ask for a second bra and for cotton layers beneath." },
+    { heading: "A female attendant", text: "Many women prefer a female relative or friend as an attendant. Ask the hospital whether a woman may stay on the ward, and who helps with bathing." },
+  ],
+  sections: [
+    {
+      heading: "Recovering without a family around you",
+      paragraphs: [
+        "A good share of Delhi's working women and students live away from their parents. Breast augmentation asks for a helper for the first days. You cannot lift your arms well, wash your hair, carry a bag or reach a high shelf, and a first night can be uncomfortable. If you have no one in the city, ask a family member to come for a week, or ask the hospital whether a home nurse is possible. {tbc}",
+        "Cook ahead, put plates and clothes at waist height, and keep a phone within reach. A friend who stays the first two nights is worth more than any gadget.",
+      ],
+    },
+    {
+      heading: "Implant, fat transfer or neither",
+      paragraphs: [
+        "Delhi clinics advertise both. A decision table in the guide sets out the differences, and the short version is that an implant adds volume and needs lifelong check-ups, while fat transfer uses your own tissue and adds a smaller amount. Ask your surgeon which suits your body and why, and whether a lift is a better question.",
+        "Be wary of any consultation that fixes a size before it has examined you. Surgeons describe a range of sizes in cubic centimetres or by dimension, and the final decision is made with measurements, not photographs.",
+      ],
+    },
+    {
+      heading: "Check-ups for years, not weeks",
+      paragraphs: [
+        "An implant is a device and does not last forever. Surgeons suggest periodic review, and they may advise a scan at some point. In Delhi, you have a wide choice of imaging centres, and not every radiologist reads implants regularly. Ask your surgeon which centre they trust and keep the report in a folder with the implant card.",
+        "If you change cities, give the card and a copy of your records to your new doctor. A reliable follow-up plan is part of what you are paying for. {pending}",
+      ],
+    },
+    {
+      heading: "Getting to and from the hospital",
+      paragraphs: [
+        "A cab or a trusted driver is better than a shared ride for the trip home. Seat belts cross the chest, and a folded cloth between the belt and the dressing is a common comfort. If you live in the NCR, ask the hospital for review times that avoid the morning and evening queues.",
+        "Women travelling alone should arrange for someone to be with them on the ride home. Share the cab details with a friend. The hospital can book a cab with you in advance.",
+      ],
+    },
+    {
+      heading: "Weddings, jobs and the calendar",
+      paragraphs: [
+        "Some women plan breast augmentation before a wedding. Swelling and a high-sitting implant take weeks to settle, and a date too close to the event is risky. Surgeons often suggest several months. {pending}",
+        "For work, a desk job often restarts in one to two weeks if you can avoid lifting. A job that needs lifting or long standing needs a longer leave. Ask your surgeon for a letter that names the restriction and its dates.",
+      ],
+    },
+    {
+      heading: "Choosing a clinic with care",
+      paragraphs: [
+        "Delhi has hospitals, boutique clinics and day-care centres that advertise breast surgery, and they differ in what they can do if something goes wrong. Ask where the operation will take place, who gives the anaesthesia and what happens if you need to be admitted overnight. Ask for the surgeon's registration and check it yourself. Keep every paper, including the consent form.",
+      ],
+    },
+  ],
+};
+
+const baGurgaon: CityTreatmentPage = {
+  ...cityBase(T, "gurgaon"),
+  seoTitle: "Breast Augmentation in Gurgaon: Cost, Recovery",
+  h1: "Breast augmentation in Gurgaon",
+  metaDescription: "Breast augmentation in Gurgaon: sample cost lines, planning around desk work and school runs, group insurance wording, and road travel on NH48.",
+  intro: "The sample total for breast augmentation in Gurgaon depends on the approach, the implant or fat transfer choice and the facility. No price is shown because no partner facility is confirmed. Gurgaon patients are often working mothers or professionals, so the plan hinges on lifting a child, a commute by car and an office that expects you back.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Gurgaon yet. The city has large hospitals and many boutique clinics. For implants, ask for a theatre with an anaesthetist, a recovery area and a written plan for a problem at night.",
+    partners: [{ type: "Hospital or day-care unit with a theatre in Gurgaon (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "An itemised, signed estimate", why: "Boutique clinics bundle implants, garments and visits", ask: "Please list the implant, the garment, the check-ups and any later removal charge on one page." },
+      { check: "Policy for a second operation", why: "Some patients need a revision for position or capsule problems", ask: "What do I pay if an implant has to be repositioned or replaced, and in which year?" },
+      { check: "Who examines you before surgery", why: "Some clinics hand the first meeting to a counsellor", ask: "Will the operating surgeon examine me and plan the size before I pay?" },
+    ],
+  },
+  travel: {
+    intro: "Patients in Gurgaon mostly live within the city or in Delhi and nearby NCR towns. They travel by car, and the first road trip home is the main risk because a seat belt and a bump press on a fresh wound. Fly-in patients and NRIs add the airport run.",
+    airport: "Indira Gandhi International Airport is close to Gurgaon (to be verified for road time)",
+    station: "Gurgaon railway station is small, and many long-distance travellers use New Delhi or Delhi Cantt (to be verified)",
+    stayDays: "To be confirmed by the partner. Many breast augmentation patients go home the same day or after one night {pending}",
+    metro: "The Delhi Metro Yellow Line and the Rapid Metro serve parts of the city (to be verified). A car with a driver is easier for the first weeks.",
+    roadTimes: [
+      { from: "South Delhi", time: "30 to 75 min", tip: "Avoid evening visits, when NH48 slows" },
+      { from: "Noida", time: "75 to 150 min", tip: "Ask whether a video check can replace one of the early visits" },
+      { from: "Faridabad", time: "60 to 120 min", tip: "Plan a seat cushion and a slow driver" },
+      { from: "Delhi airport", time: "20 to 50 min", tip: "Ask the surgeon when you can fly home after the operation {pending}" },
+    ],
+    privacyNote: "Gated societies have security desks that log visitors, and a delivery of surgical supplies is visible. Decide who needs to know, and tell the helper to keep it to herself.",
+    mapCaption: "Travel into Gurgaon from Delhi, the NCR towns and the airport, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Gurgaon hospital or day-care unit, if any, will do breast augmentation for partner patients", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: whether Gurgaon hospitals publish package rates and what they include for implants", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: current road times on NH48 and Golf Course Road at peak hours", source: "", asOf: "" },
+  ],
+  usefulness: "For working women and mothers in Gurgaon who need to plan lifting restrictions around a toddler, a driver and a desk, who hold group insurance that excludes cosmetic care, and who want a follow-up plan that fits a busy calendar.",
+  localCopy: [
+    "A Gurgaon plan begins with a child or a toddler who cannot be lifted for weeks.",
+    "The group health policy comes up early, and cosmetic breast surgery is usually excluded.",
+    "Boutique clinics bundle implants and services, so the first job is to unbundle the quote.",
+  ],
+  localNotes: [
+    { heading: "Lifting a child", text: "You cannot lift a toddler for weeks. Ask who will do the nursery run, the bath and the night wakings. A grandparent, a trained nanny or a spouse on leave are the usual answers." },
+    { heading: "Group insurance", text: "Employer group cover usually excludes cosmetic surgery. Check the exclusions list and ask the insurer in writing. A removal for a medical complication may be treated differently, so ask that too." },
+    { heading: "Gym, yoga and the school run", text: "Gurgaon's morning gyms, yoga classes and school drives all involve arm movement. Ask for dates for each, since returning too early can move an implant. {pending}" },
+    { heading: "Unbundling a boutique quote", text: "A clinic may sell one package with implants, garments, check-ups and a revision allowance. Ask for each part and what it costs if you leave it out." },
+  ],
+  sections: [
+    {
+      heading: "The toddler and the school run",
+      paragraphs: [
+        "For many Gurgaon women the main constraint is a young child. You cannot lift a toddler, push a buggy or hold a child on your hip for several weeks. A school run by car is possible once you can turn the steering wheel without pain, but ask your surgeon when. {pending}",
+        "Plan the first fortnight with named people for each part of the day. If a nanny will take over, let her meet the child's routine before your surgery date, and set aside time for a handover.",
+      ],
+    },
+    {
+      heading: "Desk work and the commute",
+      paragraphs: [
+        "A desk job can often resume in one to two weeks, in a loose top with an easy bra underneath. Laptops are a problem because arms are raised for typing, and sitting forward strains the chest. Use a raised screen if you can, and take breaks.",
+        "A driver is better than driving yourself in the first weeks. If you must drive, ask the surgeon when. The seat belt crosses the chest, and a quick stop can hurt.",
+      ],
+    },
+    {
+      heading: "Implant, size and a realistic conversation",
+      paragraphs: [
+        "A Gurgaon consultation often begins with a photo of the shape you want. A surgeon can say what your chest width, skin and tissue allow, and give you a range. Ask to try sizers in a bra, and ask what the surgeon would change if your preferred size does not suit your frame.",
+        "Ask also about a lift. If the breast has dropped, an implant alone may leave the nipple low, and the surgeon may advise a lift or a different plan. That changes the scar and the price.",
+      ],
+    },
+    {
+      heading: "A year later and the years after",
+      paragraphs: [
+        "Get the follow-up plan in writing before you pay. It should say when the first checks happen, when a scan may be advised, and what the clinic will charge for a later removal or replacement. Ask whether the surgeon will still be at the same clinic in five years, and where your records are kept.",
+        "Fly-in patients should ask for a copy of the operation note and the implant card before leaving the city.",
+      ],
+    },
+    {
+      heading: "The date: festivals, weddings and leave",
+      paragraphs: [
+        "Gurgaon calendars fill with festival leave and weddings, and surgeons are busy then. Book early if you want a specific month, and keep a few spare days. A surgical bra is heavier to wear in summer, and a cooler month makes the first weeks easier. {pending}",
+        "If a wedding is the reason for the surgery, leave several months between the operation and the date, since swelling and the position of an implant change for a while.",
+      ],
+    },
+    {
+      heading: "After the first year",
+      paragraphs: [
+        "Implants need review for many years. Ask what the clinic plans for a check at one year, and then how often. Ask whether a scan is part of the plan and what it costs. Keep the implant card with your passport and papers. If you move cities or countries, take a copy of your operation note, because a new doctor will need it.",
+      ],
+    },
+  ],
+};
+
+const newBaFaqs: FaqRow[] = [
+  faqRow(T, "delhi", "ba-del-alone", 20, "I live alone in Delhi. Who should be with me after surgery?", "A capable adult for at least the first two nights. Ask a relative to come, or ask the hospital about a home nurse. A friend can help for a few hours."),
+  faqRow(T, "delhi", "ba-del-scan", 21, "Which scan will I need later for my implants?", "The surgeon advises which scan and when. Ask which Delhi centre has experience with implants, and keep each report. {pending}"),
+  faqRow(T, "delhi", "ba-del-card", 22, "Will I get a record of my implants?", "You should ask for a card and the operation note. They name the type, size and batch. If the clinic does not give them, ask why."),
+  faqRow(T, "delhi", "ba-del-bra", 23, "How do I manage the surgical bra in Delhi summer?", "Ask for a second bra, wear a cotton layer beneath it and keep the skin dry. A rash needs the surgeon's advice."),
+  faqRow(T, "gurgaon", "ba-gur-child", 20, "When can I lift my toddler again?", "The surgeon sets the date, usually after several weeks. Arrange help for lifting until then. {pending}"),
+  faqRow(T, "gurgaon", "ba-gur-insurance", 21, "Does group health insurance cover breast augmentation?", "Usually not for cosmetic reasons. Read the exclusions and ask the insurer in writing, including what happens in a complication."),
+  faqRow(T, "gurgaon", "ba-gur-work", 22, "Can I work from my desk in the second week?", "Many people can, if they avoid lifting and take breaks. Your surgeon decides. {pending}"),
+  faqRow(T, "gurgaon", "ba-gur-quote", 23, "How do I read a boutique clinic's package?", "Ask for each part on one page: the implant, the garment, the check-ups and the revision terms. Compare like with like."),
+];
+
 export const breastAugmentation: PlasticTopic = {
   kind: "pillar",
   treatment: {
@@ -568,6 +768,6 @@ export const breastAugmentation: PlasticTopic = {
     images: { hero: {}, operation: {}, recovery: {}, card: {} },
   },
   costLines: baCosts,
-  faqs,
-  cityPages: [baKanpur, baLucknow],
+  faqs: [...faqs, ...newBaFaqs],
+  cityPages: [baKanpur, baLucknow, baDelhi, baGurgaon],
 };

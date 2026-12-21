@@ -1,4 +1,4 @@
-import { SLUGS } from "./slugs";
+import { PLASTIC_GROUPS, SLUGS } from "./slugs";
 
 // Site-wide navigation. Every href is a URL from the SEO plan (12-seo-topical-plan.md).
 // Links are filtered at render time: a link whose page does not exist, or (in LINK_MODE=live)
@@ -28,16 +28,30 @@ export const NAME_LINE = "Bestdoctorsin is a name, not a ranking. We do not rank
 
 const S = SLUGS;
 
+/** Plain names of the 18 plastic surgery procedures, used by the menus. */
+const PLASTIC_NAMES: Record<string, string> = {
+  facelift: "Facelift", rhinoplasty: "Rhinoplasty", blepharoplasty: "Blepharoplasty", "brow-lift": "Brow lift", "neck-lift": "Neck lift",
+  "chin-augmentation": "Chin augmentation", "cheek-augmentation": "Cheek augmentation",
+  "breast-augmentation": "Breast augmentation", "breast-lift": "Breast lift", "breast-reduction": "Breast reduction",
+  "tummy-tuck": "Tummy tuck", "mommy-makeover": "Mommy makeover", "arm-lift": "Arm lift", "thigh-lift": "Thigh lift", "body-lift": "Body lift",
+  otoplasty: "Otoplasty", "earlobe-repair": "Earlobe repair", "scar-revision": "Scar revision",
+};
+/** Extra operations that sit in a group next to the 18 (gynecomastia and liposuction have their own content files). */
+const EXTRA_PLASTIC: Record<string, { slug: string; name: string }[]> = {
+  breast: [{ slug: "gynecomastia-surgery", name: "Gynecomastia surgery" }],
+  body: [{ slug: "liposuction", name: "Liposuction" }],
+};
+/** Menu links for plastic surgery, grouped Face and neck, Breast, Body, Ears and scars. Every link carries its group so a hidden first link keeps the heading. */
+function plasticLinks(prefix: string, suffix: string): NavLink[] {
+  return PLASTIC_GROUPS.flatMap((g) => [
+    ...g.slugs.map((slug) => ({ label: `${PLASTIC_NAMES[slug]}${suffix}`, href: `${prefix}/${slug}`, group: g.label })),
+    ...(EXTRA_PLASTIC[g.id] ?? []).map((e) => ({ label: `${e.name}${suffix}`, href: `${prefix}/${e.slug}`, group: g.label })),
+  ]);
+}
+
 export const mainNav: NavGroup[] = [
   { label: "Treatments", href: "/treatments", links: [
-    { label: "Gynecomastia surgery", href: "/gynecomastia-surgery", group: "Plastic surgery" },
-    { label: "Liposuction", href: "/liposuction" },
-    { label: "Tummy tuck", href: "/tummy-tuck" },
-    { label: "Rhinoplasty", href: "/rhinoplasty" },
-    { label: "Breast augmentation", href: "/breast-augmentation" },
-    { label: "Breast reduction", href: "/breast-reduction" },
-    { label: "Blepharoplasty", href: "/blepharoplasty" },
-    { label: "Otoplasty", href: "/otoplasty" },
+    ...plasticLinks("", ""),
     { label: "Acne treatment", href: `/${S.acne}`, group: "Skin" },
     { label: "Hydrafacial", href: `/${S.hydrafacial}` },
     { label: "Anti-aging treatment", href: `/${S.antiAging}` },
@@ -54,20 +68,7 @@ export const mainNav: NavGroup[] = [
     { label: "Kanpur", href: "/plastic-surgery-in-kanpur" },
   ] },
   { label: "Cost", href: "/cost", links: [
-    { label: "Gynecomastia cost", href: "/cost/gynecomastia-surgery", group: "Plastic surgery" },
-    { label: "Liposuction cost", href: "/cost/liposuction" },
-    { label: "Tummy tuck cost", href: "/cost/tummy-tuck" },
-    { label: "Rhinoplasty cost", href: "/cost/rhinoplasty" },
-    { label: "Breast augmentation cost", href: "/cost/breast-augmentation" },
-    { label: "Breast reduction cost", href: "/cost/breast-reduction" },
-    { label: "Blepharoplasty cost", href: "/cost/blepharoplasty" },
-    { label: "Otoplasty cost", href: "/cost/otoplasty" },
-    { label: "Arm lift cost", href: "/cost/arm-lift", group: "Lifts and scars" },
-    { label: "Thigh lift cost", href: "/cost/thigh-lift" },
-    { label: "Neck lift cost", href: "/cost/neck-lift" },
-    { label: "Brow lift cost", href: "/cost/brow-lift" },
-    { label: "Body lift cost", href: "/cost/body-lift" },
-    { label: "Scar revision cost", href: "/cost/scar-revision" },
+    ...plasticLinks("/cost", " cost"),
     { label: "Acne treatment cost", href: `/cost/${S.acne}`, group: "Skin" },
     { label: "Hydrafacial cost", href: `/cost/${S.hydrafacial}` },
     { label: "Anti-aging treatment cost", href: `/cost/${S.antiAging}` },
@@ -106,22 +107,15 @@ export const mainNav: NavGroup[] = [
 
 export const footerNav: { label: string; links: NavLink[] }[] = [
   { label: "Treatments", links: [
-    { label: "Gynecomastia surgery", href: "/gynecomastia-surgery" },
-    { label: "Liposuction", href: "/liposuction" },
-    { label: "Tummy tuck", href: "/tummy-tuck" },
-    { label: "Rhinoplasty", href: "/rhinoplasty" },
-    { label: "Breast augmentation", href: "/breast-augmentation" },
-    { label: "Breast reduction", href: "/breast-reduction" },
-    { label: "Blepharoplasty", href: "/blepharoplasty" },
-    { label: "Otoplasty", href: "/otoplasty" },
-    { label: "Acne treatment", href: `/${S.acne}` },
-    { label: "Hydrafacial", href: `/${S.hydrafacial}` },
-    { label: "Anti-aging treatment", href: `/${S.antiAging}` },
-    { label: "Botulinum toxin injections", href: `/${S.toxin}` },
-    { label: "PRP treatment", href: `/${S.prp}` },
-    { label: "Hair transplant", href: `/${S.hairTransplant}` },
-    { label: "All plastic surgery", href: "/plastic-surgery" },
-    { label: "All skin, hair and injectables", href: "/treatments" },
+    ...plasticLinks("", ""),
+    { label: "Acne treatment", href: `/${S.acne}`, group: "Skin" },
+    { label: "Hydrafacial", href: `/${S.hydrafacial}`, group: "Skin" },
+    { label: "Anti-aging treatment", href: `/${S.antiAging}`, group: "Skin" },
+    { label: "Botulinum toxin injections", href: `/${S.toxin}`, group: "Injectables" },
+    { label: "PRP treatment", href: `/${S.prp}`, group: "Hair" },
+    { label: "Hair transplant", href: `/${S.hairTransplant}`, group: "Hair" },
+    { label: "All plastic surgery", href: "/plastic-surgery", group: "All" },
+    { label: "All skin, hair and injectables", href: "/treatments", group: "All" },
   ] },
   { label: "Cities", links: [
     { label: "Gynecomastia surgery in Gurgaon", href: "/gynecomastia-surgery-in-gurgaon" },
@@ -141,27 +135,14 @@ export const footerNav: { label: string; links: NavLink[] }[] = [
     { label: "Treatments in Kanpur", href: "/plastic-surgery-in-kanpur" },
   ] },
   { label: "Cost", links: [
-    { label: "Gynecomastia surgery cost", href: "/cost/gynecomastia-surgery" },
-    { label: "Liposuction cost", href: "/cost/liposuction" },
-    { label: "Tummy tuck cost", href: "/cost/tummy-tuck" },
-    { label: "Rhinoplasty cost", href: "/cost/rhinoplasty" },
-    { label: "Breast augmentation cost", href: "/cost/breast-augmentation" },
-    { label: "Breast reduction cost", href: "/cost/breast-reduction" },
-    { label: "Blepharoplasty cost", href: "/cost/blepharoplasty" },
-    { label: "Otoplasty cost", href: "/cost/otoplasty" },
-    { label: "Arm lift cost", href: "/cost/arm-lift" },
-    { label: "Thigh lift cost", href: "/cost/thigh-lift" },
-    { label: "Neck lift cost", href: "/cost/neck-lift" },
-    { label: "Brow lift cost", href: "/cost/brow-lift" },
-    { label: "Body lift cost", href: "/cost/body-lift" },
-    { label: "Scar revision cost", href: "/cost/scar-revision" },
-    { label: "Acne treatment cost", href: `/cost/${S.acne}` },
-    { label: "Hydrafacial cost", href: `/cost/${S.hydrafacial}` },
-    { label: "Anti-aging treatment cost", href: `/cost/${S.antiAging}` },
-    { label: "Botulinum toxin cost", href: `/cost/${S.toxin}` },
-    { label: "PRP cost", href: `/cost/${S.prp}` },
-    { label: "Hair transplant cost", href: `/cost/${S.hairTransplant}` },
-    { label: "How to compare two quotes", href: "/learn/how-to-compare-surgery-quotes" },
+    ...plasticLinks("/cost", " cost"),
+    { label: "Acne treatment cost", href: `/cost/${S.acne}`, group: "Skin" },
+    { label: "Hydrafacial cost", href: `/cost/${S.hydrafacial}`, group: "Skin" },
+    { label: "Anti-aging treatment cost", href: `/cost/${S.antiAging}`, group: "Skin" },
+    { label: "Botulinum toxin cost", href: `/cost/${S.toxin}`, group: "Injectables" },
+    { label: "PRP cost", href: `/cost/${S.prp}`, group: "Hair" },
+    { label: "Hair transplant cost", href: `/cost/${S.hairTransplant}`, group: "Hair" },
+    { label: "How to compare two quotes", href: "/learn/how-to-compare-surgery-quotes", group: "Guides" },
     { label: "All cost pages", href: "/cost" },
   ] },
   { label: "Learn and blog", links: [

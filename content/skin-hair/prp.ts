@@ -330,46 +330,46 @@ const prpGurgaon: CityTreatmentPage = {
   ...cityBase(T, "gurgaon"),
   seoTitle: "PRP Treatment in Gurgaon: Cost, Sessions, Risks",
   h1: "PRP treatment in Gurgaon",
-  metaDescription: "PRP treatment in Gurgaon (Gurugram): sample cost lines, sessions, recovery, risks and how to reach the clinic from Delhi. Results vary.",
+  metaDescription: "PRP in Gurgaon, also called Gurugram: sample cost lines, session spacing, recovery, risks and the trip in from Delhi. Results vary.",
   intro: "PRP treatment in Gurgaon (also written Gurugram) is a course of short visits, usually fitted around office hours. The local sample cost per session is {tbc} until quotes are collected. Evidence is mixed and results vary, so ask what the plan is if you see no change.",
   includes: { review: "varies", aftercare: "varies" },
   facilities: {
-    intro: "A partner facility exists in Gurgaon for other treatments, and whether it provides PRP is to be confirmed. We do not name it. In this city PRP is given in day-care clinics and dermatology clinics, so ask what kind of place you are in.",
-    partners: [{ type: "Day-care facility or clinic in Gurgaon (to be confirmed)", count: null }],
+    intro: "Gurgaon has a partner facility for other treatments, and we have not confirmed that it gives PRP, so we leave it unnamed. PRP here is done in day-care clinics and dermatology clinics. Check which kind you are booking.",
+    partners: [{ type: "Clinic or day-care unit in Gurgaon that gives PRP (to be confirmed)", count: null }],
     accreditation: null,
-    checks: prpChecks("Ask whether the same doctor sees you at every session."),
+    checks: prpChecks("Ask whether one doctor draws and injects at each sitting."),
   },
   travel: {
-    intro: "Most people fit a PRP course around the working week. Choose a clinic near your office or on your commute, and ask which evening slots are kept for repeat sessions.",
-    airport: "Indira Gandhi International Airport, Delhi (to be verified)",
-    station: "HUDA City Centre (Yellow Line) and Sikandarpur (Rapid Metro)",
-    stayDays: "Same day. No stay for sessions",
-    metro: "Sikandarpur and HUDA City Centre serve much of the commercial belt. After a scalp session, a cap and a short cab are easier than a long walk in the heat. {sample} The distance to a facility is added once one is confirmed.",
+    intro: "Most people fit a PRP course around the working week. A clinic on your commute or by the office saves time, and you can ask which evening slots are held for repeat sessions.",
+    airport: "Delhi's Indira Gandhi International Airport (still to be checked)",
+    station: "Yellow Line to HUDA City Centre, or Rapid Metro to Sikandarpur",
+    stayDays: "Same day. A PRP session needs no overnight stay",
+    metro: "Sikandarpur and HUDA City Centre stations cover much of the commercial belt. After a scalp session, a cap and a short cab beat a long walk in the heat. {sample} We will add the distance once a facility is confirmed.",
     roadTimes: [
       { from: "South Delhi", time: "40 to 70 min", tip: "An evening slot may cross the highway rush, so try mid-morning" },
-      { from: "Noida", time: "70 to 110 min", tip: "Check clinics in Noida before you commit to a course here" },
+      { from: "Noida", time: "70 to 110 min", tip: "Compare Noida clinics before you commit to a PRP course in Gurgaon" },
       { from: "Faridabad", time: "60 to 100 min", tip: "A weekend slot suits a course spaced by weeks" },
-      { from: "Rewari", time: "60 to 90 min", tip: "Plan sessions on days you are in the city anyway" },
+      { from: "Rewari", time: "60 to 90 min", tip: "Put sessions on days you are in the city anyway" },
     ],
-    privacyNote: "Many clients come from nearby offices. You do not need to explain visits to colleagues. Ask the clinic to keep the treatment name out of messages and reminders.",
-    mapCaption: "Travel into Gurgaon from Delhi and nearby towns, no building shown.",
+    privacyNote: "Many clients work nearby, so colleagues may see you arrive. Ask the clinic to leave PRP off messages and reminders. Nobody needs an explanation for a short visit.",
+    mapCaption: "Routes into Gurgaon from Delhi and the towns around it, with no building marked.",
   },
   localContext: [
     { text: "NEEDS REAL DATA: whether the Gurgaon partner facility provides PRP, and its type", source: "", asOf: "" },
     { text: "NEEDS REAL DATA: groundwater hardness for Gurugram (Central Ground Water Board report, year)", source: "", asOf: "" },
     { text: "NEEDS REAL DATA: Rapid Metro and road route to the facility, with a date", source: "", asOf: "" },
   ],
-  usefulness: "For people in Gurgaon (Gurugram) who plan a PRP course around office hours, with notes on evening slots, the Rapid Metro, the naming of the city, hard-water questions with no claim attached, and coming from Delhi each time.",
+  usefulness: "For people in Gurgaon (Gurugram) planning a PRP course around office hours. It covers evening slots, the Rapid Metro, the two names of the city, hard-water questions with no claim attached, and the trip from Delhi each time.",
   localCopy: [
     "In Gurgaon a PRP course has to fit an office week, so evening slots and the Rapid Metro come first.",
     "The question of coming from Delhi each time depends on the number of trips as well as the distance.",
     "Hard water is a common question here, and no claim is made without a source.",
   ],
   localNotes: [
-    { heading: "Gurgaon or Gurugram", text: "They are the same city. We use Gurgaon here because more people search for it, and the body text also says Gurugram. Either spelling works when you ask a clinic." },
+    { heading: "Gurgaon or Gurugram", text: "Gurgaon and Gurugram are one city. The page uses Gurgaon because it is the more common search, and the body text also says Gurugram. A clinic will understand either spelling." },
     { heading: "Evening slots after office", text: "Some clinics keep evening slots. Ask which days and until what time. An evening scalp session lets you go home and rest, and you avoid an office meeting with a red or tender scalp." },
     { heading: "The Rapid Metro route", text: "Sikandarpur is on the Rapid Metro and HUDA City Centre is on the Yellow Line. Ask the clinic how far it is from either, and check the walk or the cab you will need on a hot day." },
-    { heading: "Coming from Delhi each time", text: "People travel from South Delhi and nearby towns. Compare Delhi and Gurgaon plans on the number of trips and the total, along with the price of one session. Delhi is the nearest other city we cover." },
+    { heading: "Coming from Delhi each time", text: "People travel from South Delhi and nearby towns. Compare Delhi and Gurgaon plans on the number of trips and the total, and on the price of one session. Delhi is the closest other city on our list." },
   ],
   sections: [
     {
@@ -382,27 +382,27 @@ const prpGurgaon: CityTreatmentPage = {
     {
       heading: "Heat, air conditioning and scalp care",
       paragraphs: [
-        "Gurgaon summers run from April into September, with heat and sweat. After a scalp session, the doctor will say when to wash your hair and when to avoid heat and hard exercise. Air-conditioned offices dry the skin, so skin PRP aftercare may need a moisturiser, and the doctor will say which kind.",
+        "Heat and sweat come with the Gurgaon summer, from April into September. After a scalp session, the doctor will say when to wash your hair and when to avoid heat and hard exercise. Air-conditioned offices dry the skin, so skin PRP aftercare may need a moisturiser, and the doctor will say which kind.",
         "We make no claim that heat or air conditioning changes how PRP works.",
       ],
     },
     {
       heading: "Hard water, shampoo and hair questions",
       paragraphs: [
-        "Groundwater in parts of Gurugram is described as hard or salty, and many people ask whether it affects their hair. We make no claim that water causes hair thinning, and no source is yet attached. Ask the doctor which shampoo suits your scalp and how often to wash.",
+        "Parts of Gurugram have groundwater described as hard or salty, and people often ask whether it touches their hair. We make no claim that water causes hair thinning, and no source is yet attached. Ask the doctor which shampoo suits your scalp and how often to wash.",
       ],
     },
     {
       heading: "Referral habits and asking a second doctor",
       paragraphs: [
-        "People often take a clinic name from a colleague. A name is a place to start, and not a check. Ask for the registration, the written plan, the number of sessions and what the plan is if you see no change. A second opinion from a dermatologist you already see is a good step.",
+        "People often take a clinic name from a colleague. A name gives you somewhere to start. Ask for the registration, the written plan, the number of sessions and what the plan is if you see no change. A second opinion from a dermatologist you already see is a good step.",
         "Be careful of a package of many sessions on the first day, and ask for the price of one session by itself.",
       ],
     },
     {
       heading: "Monsoon and keeping the rhythm",
       paragraphs: [
-        "Heavy rain can cause long delays in July and August. Leave a buffer for each visit. A session delayed by a week or two is usually acceptable, and the clinic can tell you how much delay the plan allows.",
+        "Rain in July and August can hold up the roads. Allow extra time on session days. Delaying a session by a week or two is usually acceptable, and the clinic can say how much slack the plan has.",
       ],
     },
   ],
@@ -413,35 +413,35 @@ const prpLucknow: CityTreatmentPage = {
   seoTitle: "PRP Treatment in Lucknow: Cost, Sessions, Risks",
   h1: "PRP treatment in Lucknow",
   metaDescription: "PRP treatment in Lucknow: sample cost lines, sessions, recovery, risks and how to reach the clinic from Barabanki, Unnao and Sitapur. Results vary.",
-  intro: "PRP treatment in Lucknow is a course of short visits, and many people travel in from nearby towns for each one. The local sample cost per session is {tbc} until quotes are collected. Evidence is mixed and results vary, so count the trips and ask what the plan is if you see no change.",
+  intro: "PRP in Lucknow is a course of short visits, and people from the surrounding towns make the trip for each one. The local sample cost per session is {tbc} until quotes are collected. Evidence is mixed and results vary, so count the trips and ask what the plan is if you see no change.",
   includes: { review: "varies", aftercare: "varies" },
   facilities: {
-    intro: "No partner facility is confirmed in Lucknow yet. PRP is given in day-care clinics and dermatology clinics. If care ends up in another city, we will say so at the top of this page and not claim a local site.",
-    partners: [{ type: "Day-care facility or clinic in Lucknow (to be confirmed)", count: null }],
+    intro: "Lucknow has no confirmed partner facility yet. PRP here is done in day-care clinics and dermatology clinics. If PRP turns out to be in another city, the top of this page will say so and we will claim no local site.",
+    partners: [{ type: "Clinic or day-care unit in Lucknow that gives PRP (to be confirmed)", count: null }],
     accreditation: null,
-    checks: prpChecks("From a nearby town, ask who sees you if something goes wrong between sessions."),
+    checks: prpChecks("If you come from out of town, ask whom to call if the scalp reacts between sessions."),
   },
   travel: {
     intro: "A PRP course repeats a short visit every few weeks. From a district town, that is a series of day trips, so plan them as a set and not one at a time.",
-    airport: "Chaudhary Charan Singh International Airport, Lucknow (to be verified)",
-    station: "Charbagh station and the Lucknow Metro (to be verified against the facility)",
-    stayDays: "Same day. No stay for sessions",
-    metro: "The Lucknow Metro runs along a north-south line and suits a consultation in the city. After a scalp session, a cab with a cap keeps sun and dust off a tender scalp. {sample} Stations near a facility are added once it is confirmed.",
+    airport: "Lucknow's Chaudhary Charan Singh International Airport (still to be checked)",
+    station: "Charbagh station and the Lucknow Metro, to be matched to the facility's address",
+    stayDays: "Same day. A PRP session needs no overnight stay",
+    metro: "The Lucknow Metro line runs north to south, which works for a consultation in the city. After a scalp session, a cab with a cap keeps sun and dust off a tender scalp. {sample} We will list nearby stations once a facility is confirmed.",
     roadTimes: [
-      { from: "Barabanki", time: "40 to 70 min", tip: "Short enough for a session and a same-day return" },
-      { from: "Unnao", time: "60 to 100 min", tip: "Book the earliest slot to avoid afternoon heat" },
-      { from: "Sitapur", time: "80 to 120 min", tip: "Ask whether reviews can be by video" },
-      { from: "Hardoi", time: "100 to 150 min", tip: "Plan sessions on days you are in the city anyway" },
+      { from: "Barabanki", time: "40 to 70 min", tip: "A sitting and a same-day return are realistic" },
+      { from: "Unnao", time: "60 to 100 min", tip: "Take the first slot and be home before the afternoon heat" },
+      { from: "Sitapur", time: "80 to 120 min", tip: "Ask whether the review visits can be by video" },
+      { from: "Hardoi", time: "100 to 150 min", tip: "Match sessions to days you are in Lucknow anyway" },
     ],
-    privacyNote: "In a smaller town a neighbour may recognise you at a clinic. A quiet slot or a different waiting area can help, and the clinic should keep the treatment name out of messages.",
-    mapCaption: "Travel into Lucknow from nearby districts, no building shown.",
+    privacyNote: "A neighbour from a smaller town may recognise you at a clinic. Ask for a quiet slot or another waiting area, and for PRP to be left off messages.",
+    mapCaption: "Roads into Lucknow from the surrounding districts, with no building marked.",
   },
   localContext: [
     { text: "NEEDS REAL DATA: which Lucknow facility, if any, will provide PRP, and its type", source: "", asOf: "" },
     { text: "NEEDS REAL DATA: road times from Barabanki, Unnao, Sitapur and Hardoi, checked on a map with a date", source: "", asOf: "" },
     { text: "NEEDS REAL DATA: Lucknow climate normals for heat, dust and humidity (IMD) and Gomti water supply hardness", source: "", asOf: "" },
   ],
-  usefulness: "For readers in Lucknow and nearby districts who must plan a PRP course as a series of day trips, with notes on spacing sessions around holidays, a Hindi-speaking coordinator, summer sweat and dust on a tender scalp.",
+  usefulness: "Written for people in Lucknow and the surrounding districts who must plan a PRP course as a series of day trips, with notes on spacing sessions around holidays, a Hindi-speaking coordinator, summer sweat and dust on a tender scalp.",
   localCopy: [
     "From a district town, a PRP course is a series of day trips that are planned as a set.",
     "Sessions can be spaced around festivals and holidays if the doctor agrees.",
@@ -450,8 +450,8 @@ const prpLucknow: CityTreatmentPage = {
   localNotes: [
     { heading: "Do I travel for every session", text: "Ask which visits need you in person and which can be a video call with photos. A session needs you at the clinic, and a review often does not. Count only the sessions as trips, and plan the rest." },
     { heading: "Spacing around holidays", text: "Sessions are spaced weeks apart, so you can choose dates that fit festivals, Eid and holidays, if the doctor agrees. Fix the dates for the whole course at the first visit." },
-    { heading: "Hindi-speaking coordinator", text: "The consultation and the first calls can be in Hindi or Hinglish. Ask for a coordinator who speaks Hindi, and for the plan and the aftercare written in the language you read most easily. {tbc}" },
-    { heading: "Areas people ask about", text: "People often ask about clinics in Gomti Nagar, Hazratganj and Indira Nagar. We name no clinic. Choose by the doctor and the written plan, and then by distance and the trips you need to make." },
+    { heading: "Hindi-speaking coordinator", text: "Hindi or Hinglish works for the consultation and the first calls. Ask for a coordinator who speaks Hindi, and for the session plan and scalp aftercare written in a language you read easily. {tbc}" },
+    { heading: "Areas people ask about", text: "Gomti Nagar, Hazratganj and Indira Nagar are the areas people mention for PRP. No clinic is named here. Weigh the doctor and the written plan first, then the distance and the number of sessions you must travel for." },
   ],
   sections: [
     {
@@ -471,7 +471,7 @@ const prpLucknow: CityTreatmentPage = {
     {
       heading: "Water and hair washing",
       paragraphs: [
-        "Households use a mix of piped supply and groundwater, and hardness varies by area. People ask whether water affects hair. We make no claim that it causes hair thinning. Ask the doctor which shampoo suits your scalp and how often to wash.",
+        "Water at home comes from the piped supply and groundwater, and hardness differs by area. People ask whether it affects hair. We make no claim that it causes hair thinning. Ask the doctor which shampoo suits your scalp and how often to wash.",
       ],
     },
     {
@@ -484,7 +484,7 @@ const prpLucknow: CityTreatmentPage = {
     {
       heading: "Seasons, festivals and fog",
       paragraphs: [
-        "Wedding season, Diwali and Eid fill roads and clinics. Winter fog can delay roads and trains. Plan the course so that no session falls on a day when travel is likely to be hard, and keep a spare date in the calendar.",
+        "Wedding season, Diwali and Eid fill roads and clinics. Winter fog can hold up buses and trains between sessions. Plan the course so that no session falls on a day when travel is likely to be hard, and keep a spare date in the calendar.",
       ],
     },
   ],
@@ -494,36 +494,36 @@ const prpKanpur: CityTreatmentPage = {
   ...cityBase(T, "kanpur"),
   seoTitle: "PRP Treatment in Kanpur: Cost, Sessions, Risks",
   h1: "PRP treatment in Kanpur",
-  metaDescription: "PRP treatment in Kanpur: sample cost lines, sessions, recovery, risks and how to reach the clinic from Unnao and Kanpur Dehat. Results vary.",
-  intro: "PRP treatment in Kanpur is a course of short visits every few weeks. The local sample cost per session is {tbc} until quotes are collected. No partner facility is confirmed in Kanpur yet, so the first question is whether sessions are local or in Lucknow, and whether reviews can be done near home.",
+  metaDescription: "PRP sessions in Kanpur: sample cost lines, the gap between visits, recovery, risks and the trip in from Unnao and Kanpur Dehat. Results vary.",
+  intro: "PRP treatment in Kanpur is a course of short visits every few weeks. The local sample cost per session is {tbc} until quotes are collected. We have no confirmed partner for Kanpur PRP yet, so the opening question is where the sessions would happen, here or in Lucknow, and whether the follow-up visits can stay near home.",
   includes: { review: "varies", aftercare: "varies" },
   facilities: {
-    intro: "No partner facility is confirmed in Kanpur, and Lucknow is the nearest other city we cover. If PRP is given in Lucknow, we will say so at the top of this page, with the trip time. Until then, this page shows how to plan a course and what to check.",
-    partners: [{ type: "Day-care facility or clinic in Kanpur (to be confirmed)", count: null }],
+    intro: "Kanpur has no confirmed partner for PRP, and Lucknow is the closest other city on our list. If sessions turn out to be in Lucknow, the top of this page will say so and give the trip time. For now the page covers how to plan a series of visits and what to ask.",
+    partners: [{ type: "Clinic or day-care unit in Kanpur that gives PRP (to be confirmed)", count: null }],
     accreditation: null,
-    checks: prpChecks("If care is in Lucknow, ask which visits must be there."),
+    checks: prpChecks("If PRP is in Lucknow, ask which sessions must be there."),
   },
   travel: {
     intro: "A PRP course repeats a short visit every four to six weeks in many plans. For Kanpur, plan the interval around a trip you can make again and again.",
-    airport: "Kanpur civil airport and Lucknow airport (service and schedules to be verified)",
-    station: "Kanpur Central, and Charbagh in Lucknow (to be verified)",
+    airport: "Kanpur civil airport or Lucknow airport; flights and timings still to be checked",
+    station: "Kanpur Central, or Charbagh for sessions in Lucknow (still to be checked)",
     stayDays: "Same day for Kanpur visits. A Lucknow visit is a day trip",
-    metro: "Kanpur has a metro line that is partly open, and the part open is to be checked against any facility. {sample} After a scalp session, a cab with a cap is easier than a crowded vehicle.",
+    metro: "Part of the Kanpur metro line is open, and the open stations must be compared with any facility's address. {sample} A cab with a cap suits the ride home after a scalp session better than a packed coach.",
     roadTimes: [
       { from: "Unnao", time: "30 to 60 min", tip: "Close enough for a session and a same-day return" },
       { from: "Kanpur Dehat", time: "40 to 80 min", tip: "An early slot avoids afternoon heat" },
       { from: "Fatehpur", time: "70 to 110 min", tip: "Ask whether the gap between sessions can be longer" },
       { from: "Lucknow", time: "100 to 150 min", tip: "The other city we cover. Compare the trips before you commit to a course" },
     ],
-    privacyNote: "In a mid-sized city many people know each other. You do not have to explain visits, and a clinic should keep the treatment name out of messages.",
-    mapCaption: "Travel into Kanpur from nearby towns, and the road to Lucknow, no building shown.",
+    privacyNote: "Kanpur is a mid-sized city and people often know each other. A PRP course means repeat visits, so ask the clinic to keep the treatment name off reminders and messages.",
+    mapCaption: "Routes into Kanpur from the surrounding towns and the road to Lucknow, with no building marked.",
   },
   localContext: [
     { text: "NEEDS REAL DATA: whether any partner facility exists in Kanpur for PRP, and its type", source: "", asOf: "" },
     { text: "NEEDS REAL DATA: Kanpur to Lucknow rail timings and road time, from a map or timetable with a date", source: "", asOf: "" },
     { text: "NEEDS REAL DATA: Kanpur air quality record (public CPCB station data) and groundwater hardness", source: "", asOf: "" },
   ],
-  usefulness: "For readers in Kanpur and nearby towns who must decide whether PRP sessions are local or in Lucknow, with notes on train timings for a four to six week interval, local reviews, and dust and hard-water questions that carry no claim.",
+  usefulness: "Written for people around Kanpur choosing between local PRP sessions and a trip to Lucknow. It covers train timings for a four to six week interval, reviews done locally, and dust and hard-water questions that carry no claim.",
   localCopy: [
     "In Kanpur a PRP course raises one question first: do sessions happen here or in Lucknow.",
     "A four to six week gap suits a regular train or road trip if the timings are checked.",
@@ -532,14 +532,14 @@ const prpKanpur: CityTreatmentPage = {
   localNotes: [
     { heading: "Do I travel to Lucknow", text: "If PRP is given only in Lucknow, each session is a day trip. Ask whether any part of the course can be in Kanpur, and which visits need the doctor who made the plan." },
     { heading: "Rail timings for a four to six week visit", text: "A regular gap between sessions suits a fixed train or road trip. Check the timings and the return before you book the course. Winter fog can delay trains, so keep a spare date." },
-    { heading: "Reviews done locally", text: "Ask whether a Kanpur doctor can do a simple review if the plan is written down, and what the planning doctor needs to see afterwards. A review by video with photos in daylight may also be possible." },
-    { heading: "Dust and hard water", text: "Kanpur is an industrial city and people ask about dust and water and their hair. We make no claim that either causes hair thinning. Ask the doctor which shampoo suits your scalp. {pending}" },
+    { heading: "Reviews done locally", text: "Ask whether a Kanpur doctor could handle a basic review visit if the plan is on paper, and what the planning doctor wants to see afterwards. A video review with daylight photos may also work." },
+    { heading: "Dust and hard water", text: "People in Kanpur ask whether dust and hard water thin hair. We make no claim that they do. Ask the doctor which shampoo suits a scalp that is having PRP. {pending}" },
   ],
   sections: [
     {
       heading: "Is it in Kanpur or in Lucknow",
       paragraphs: [
-        "That depends on whether a facility in Kanpur provides PRP, and none is confirmed yet. If the course is in Lucknow, each session is a day trip, and the plan should say how many trips there are and which of them are essential.",
+        "The answer rests on whether any Kanpur facility gives PRP, and we have confirmed none. If the course is in Lucknow, every session is a day trip, so the plan should count the trips and mark the ones that cannot be skipped.",
         "Ask whether the first session and a final review need to be in person, and whether the middle sessions can be done by a local doctor under the plan. Not every part of a course can be moved, and the doctor decides.",
       ],
     },
@@ -553,21 +553,21 @@ const prpKanpur: CityTreatmentPage = {
     {
       heading: "Cold winters, hot summers and the scalp",
       paragraphs: [
-        "Kanpur has cold dry winters and hot summers, with dust and industrial air through the year. After a scalp session the doctor will say when to wash your hair and what to avoid. We make no claim that dust, heat or cold changes how PRP works.",
+        "Winters in Kanpur are cold and dry, summers are hot, and dust and industrial air stay through the year. Once a scalp session is done, the doctor will say when to wash and what to avoid. We make no claim that dust, heat or cold changes how PRP works.",
         "In winter, hot water on a tender scalp can sting. In summer, sweat and dust are the concern. Ask what to do in the month you book.",
       ],
     },
     {
       heading: "Water, shampoo and hair questions",
       paragraphs: [
-        "Water supply in the city mixes the river, piped supply and groundwater, and hardness differs by neighbourhood. People ask about hair and water. We make no claim that water causes hair thinning. Ask the doctor which shampoo suits your scalp and how often to wash.",
+        "The city's water comes from the river, the piped supply and groundwater, and hardness differs by neighbourhood. We make no claim that water thins hair. Between PRP sessions, ask the doctor which shampoo to use and how often to wash.",
       ],
     },
     {
       heading: "Referral, language and a second opinion",
       paragraphs: [
-        "Hindi and Hinglish are common in clinics. A family doctor can refer you and keep your notes, which helps if you see doctors in two cities. If hair thinning is the reason, ask whether thyroid, iron and hormone levels have been checked, and bring the reports.",
-        "If a person promises a result before a doctor has examined you, take that as a reason to ask for the plan in writing and a second opinion.",
+        "Clinics here work in Hindi and Hinglish, so ask for the PRP plan in the language you read most easily. A family doctor can refer you and hold your notes, which helps when one doctor plans the course and another does a review. For hair thinning, ask whether thyroid, iron and hormone levels were checked, and bring the reports.",
+        "Anyone who promises a result before a doctor has examined you gives you a reason to get the session plan on paper and a second opinion.",
       ],
     },
   ],

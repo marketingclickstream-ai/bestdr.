@@ -558,6 +558,206 @@ const faqs: FaqRow[] = [
   faqRow(T, "lucknow", "rh-lko-cold", 23, "What if I catch a cold after rhinoplasty?", "Tell the surgeon. A cold blocks a nose that is already blocked, and medicines need care. Ask in advance which medicines are fine."),
 ];
 
+// ------------------------------------------------------------------ Delhi and Gurgaon city pages (release 5)
+const rhDelhi: CityTreatmentPage = {
+  ...cityBase(T, "delhi"),
+  seoTitle: "Rhinoplasty in Delhi: Cost, Recovery, Risks",
+  h1: "Rhinoplasty in Delhi",
+  metaDescription: "Rhinoplasty in Delhi: sample cost lines, the splint week in a mask-wearing city, ENT and plastic surgeon routes, winter dryness and NCR travel.",
+  intro: "The sample total for rhinoplasty in Delhi depends on the scope, whether cartilage is taken from the ear or rib, and the stay. No price is shown because no partner facility is confirmed. In Delhi, people ask how to cover a splint in public, whether an ENT doctor or a plastic surgeon should plan the work, and how to schedule around photographs.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Delhi yet. Rhinoplasty is usually done under general anaesthesia in a hospital or day-care unit with an anaesthetist. Delhi has both kinds, and some clinics advertise nose work without a full recovery area, so ask which setting your quote means.",
+    partners: [{ type: "Hospital or day-care unit with a theatre in Delhi (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "Who does the breathing assessment", why: "A blocked nose may need septum work from an ENT surgeon", ask: "Will you examine my airway, and who does the septum if it needs correcting?" },
+      { check: "Recovery area and anaesthetist", why: "General anaesthesia needs a recovery bay and a doctor trained for it", ask: "Where do I wake up, and who watches me for the first hours?" },
+      { check: "Revision terms in writing", why: "Delhi quotes vary on a touch-up", ask: "What happens to the fee if a small correction is needed, and after how many months?" },
+    ],
+  },
+  travel: {
+    intro: "People come to Delhi for rhinoplasty from the NCR towns and from other states. The trip home is easier than for a tummy tuck, because you can walk and sit, but a nose that is taped and swollen is sensitive to knocks in a crowd and to dust in an open vehicle.",
+    airport: "Indira Gandhi International Airport (to be verified for terminal and road time to your hospital)",
+    station: "New Delhi, Old Delhi, Hazrat Nizamuddin and Anand Vihar stations serve different directions",
+    stayDays: "To be confirmed by the partner. Many rhinoplasty patients go home the same day or the next day {pending}",
+    metro: "The Delhi Metro is usable once you can walk comfortably, but a crowded car is a risk for a taped nose. Choose off-peak hours or a cab for the splint week.",
+    roadTimes: [
+      { from: "Noida", time: "45 to 90 min", tip: "Book the splint removal visit outside the peak hours" },
+      { from: "Ghaziabad", time: "50 to 100 min", tip: "A cab with closed windows keeps dust off the dressing" },
+      { from: "Faridabad", time: "45 to 90 min", tip: "Plan a companion for the first return trip" },
+      { from: "Gurgaon", time: "40 to 90 min", tip: "Ask about a follow-up visit that suits your office day" },
+    ],
+    privacyNote: "Delhi is big enough that a person with a splint draws little comment on a main road, but office colleagues and building neighbours notice. Decide your explanation before the operation date.",
+    mapCaption: "Travel into Delhi from the NCR towns and from the stations, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Delhi hospital or day-care unit, if any, will do rhinoplasty for partner patients", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: Delhi winter and summer air quality (public CPCB data, month and station) and any advice from an ENT doctor on nasal care in poor air", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: whether Delhi centres publish a revision policy", source: "", asOf: "" },
+  ],
+  usefulness: "For people in Delhi and the NCR who want to know how to plan a splint week, which doctor to see first, how winter dryness and city air affect nasal care, and how to settle on a scope that the quote actually names.",
+  localCopy: [
+    "A Delhi rhinoplasty plan often begins with a photograph and ends with a conversation about the airway.",
+    "Mask habits from the pandemic years make the splint week easier to hide, but a mask presses on healing skin.",
+    "The decision is as much about timing against office and family events as about the nose.",
+  ],
+  localNotes: [
+    { heading: "ENT or plastic surgeon first", text: "If you cannot breathe through one side, an ENT doctor can examine the septum and turbinates first. A plastic surgeon with nose training may do both parts. Ask who will do what, and whether the quote names the septum work." },
+    { heading: "Masks and the splint", text: "A mask loop or strap presses on a swollen nose. Ask when a mask is allowed, and which kind. Dust and smog are reasons to want one, so ask for a plan before the bad-air days. {pending}" },
+    { heading: "Winter dryness", text: "Delhi winters are dry and cold. The inside of the nose can crust, and saline spray or ointment is often advised. Ask the surgeon what to use and how often. {pending}" },
+    { heading: "Photographs and matrimonial profiles", text: "Some people plan a nose operation before wedding photographs or a matrimonial profile. Swelling can last for many months, so a photograph taken a few weeks after surgery shows the swelling more than the shape." },
+  ],
+  sections: [
+    {
+      heading: "Seeing yourself through a camera",
+      paragraphs: [
+        "Many Delhi patients arrive with screenshots from a phone. A surgeon uses them to understand what you hope for, but a photograph shows one angle in one light. Bring a few pictures of yourself from the front, the side and three-quarter views. A surgeon may also show computer images, which are a conversation tool and not a promise.",
+        "Ask what the surgeon thinks your skin, cartilage and bone allow. A thick-skinned nose changes less than a thin-skinned one, and the surgeon can say which you have.",
+      ],
+    },
+    {
+      heading: "A fortnight with a splint at work",
+      paragraphs: [
+        "A splint stays on for about a week in many plans, and bruising around the eyes lasts longer. {pending} Delhi offices vary: a bank branch with walk-in clients is harder than a desk that allows video calls with the camera off.",
+        "Plan the first week at home. Return to the office in stages, and ask your surgeon about glasses, which rest on the bridge and can press the healing nose. Some patients use tape to lift the frame, and some wear contact lenses for a few weeks. Ask first.",
+      ],
+    },
+    {
+      heading: "Air, dust and nasal care",
+      paragraphs: [
+        "A nose just operated on takes in dust and dry air directly. Delhi's air is poor on many winter days and dusty in the hot months. A surgeon cannot control the air, but a plan for saline rinses, a home air purifier if you have one and avoiding dusty places in the first weeks is reasonable to discuss.",
+        "Do not use any drops or sprays that you were not given. Ask which ones are allowed, and tell the surgeon about any allergy or sinus history.",
+      ],
+    },
+    {
+      heading: "Travel in the splint week",
+      paragraphs: [
+        "A cab or a family car is easier than the metro in the first week. Avoid a crowded car at the interchange stations, because an elbow or a bag swung by a stranger is the main risk. A seat belt is fine. A two-wheeler pillion ride in wind and dust is not a good plan until the surgeon clears it.",
+        "If you travel by air to or from Delhi, ask whether you can fly with a splint and when it is sensible. Cabin air is dry, and a nose can feel blocked. {pending}",
+      ],
+    },
+    {
+      heading: "Family, privacy and expectations",
+      paragraphs: [
+        "In many Delhi families a nose operation is discussed with parents or a partner, and not always with the wider family. Decide who knows before the date, and who will help in the first days. If a parent is anxious, bring them to the consultation so that they hear the same plan.",
+        "Everybody has a view about a nose, including relatives who will comment on the result. The surgeon's task is to plan what is possible for your face. Ask for a second opinion if you feel you are being sold a shape that does not suit it.",
+      ],
+    },
+    {
+      heading: "Choosing the surgeon and the second opinion",
+      paragraphs: [
+        "Delhi has many surgeons who advertise nose surgery, and the range of training is wide. Ask who will operate and where you can check their registration. Ask how many nose operations they plan each month and what they do when a result is not what you hoped for. A second opinion is routine, and a surgeon who welcomes it is giving you good information.",
+      ],
+    },
+  ],
+};
+
+const rhGurgaon: CityTreatmentPage = {
+  ...cityBase(T, "gurgaon"),
+  seoTitle: "Rhinoplasty in Gurgaon: Cost, Recovery, Risks",
+  h1: "Rhinoplasty in Gurgaon",
+  metaDescription: "Rhinoplasty in Gurgaon: sample cost lines, planning swelling around video calls and client work, gyms, glasses, dry office air and NH48 travel.",
+  intro: "The sample total for rhinoplasty in Gurgaon depends on the scope, the grafts and the stay, and no price is shown because no partner facility is confirmed. Most Gurgaon questions are about work: how long swelling shows on a video call, when a gym can restart, and how a long recovery fits a corporate calendar.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Gurgaon yet. The city has many private hospitals and day-care units, some linked to corporate groups. For rhinoplasty, ask where the anaesthetist works, where you recover and which doctor sees you if you call at night.",
+    partners: [{ type: "Hospital or day-care unit with a theatre in Gurgaon (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "A named person for after-hours calls", why: "Nose bleeding or a splint problem can come late in the evening", ask: "Who takes my call at night, and how soon can I be seen?" },
+      { check: "A follow-up schedule for a year", why: "A nose keeps changing for many months", ask: "Which visits are in the plan, and which are charged?" },
+      { check: "Photographs and consent", why: "Clinics photograph noses for planning", ask: "Where are my pictures stored, and who can see them?" },
+    ],
+  },
+  travel: {
+    intro: "Gurgaon draws working adults from Delhi, Noida and Faridabad, and some from other cities who stay for the first week. The main trip is a short one: a ride home after surgery, then a few visits for splint removal and checks. A car is the sensible way for all of them.",
+    airport: "Indira Gandhi International Airport is close to Gurgaon (to be verified for road time)",
+    station: "Gurgaon railway station is small, and many long-distance travellers use New Delhi or Delhi Cantt (to be verified)",
+    stayDays: "To be confirmed by the partner. Many rhinoplasty patients go home the same day or the next day {pending}",
+    metro: "The Delhi Metro Yellow Line and the Rapid Metro serve parts of the city (to be verified). A cab is easier in the splint week, and it avoids the stairs and crowds.",
+    roadTimes: [
+      { from: "South Delhi", time: "30 to 75 min", tip: "Book splint removal in the middle of the day" },
+      { from: "Noida", time: "75 to 150 min", tip: "Ask whether a photo check can replace one visit" },
+      { from: "Faridabad", time: "60 to 120 min", tip: "Plan a companion for the first drive home" },
+      { from: "Delhi airport", time: "20 to 50 min", tip: "Ask the surgeon when you can fly home, and book the ticket after the answer {pending}" },
+    ],
+    privacyNote: "A Gurgaon office is often an open floor with many eyes. Plan your leave so that you return after the splint and the worst bruising have gone, and decide what you tell colleagues.",
+    mapCaption: "Travel into Gurgaon from Delhi, the NCR towns and the airport, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Gurgaon hospital or day-care unit, if any, will do rhinoplasty for partner patients", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: construction dust and air quality near the partner site (public CPCB data, month and station)", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: current road times on NH48 and Golf Course Road at peak hours", source: "", asOf: "" },
+  ],
+  usefulness: "For working professionals in Gurgaon who want to plan a nose operation around meetings, video calls, a gym routine and a long swelling period, and for fly-in patients who need a follow-up plan they can keep after going home.",
+  localCopy: [
+    "Swelling shows longest on the camera of a video call, which is where many Gurgaon patients are seen.",
+    "A Gurgaon patient may be from another city, so follow-up for a year is the main planning problem.",
+    "Corporate calendars make a week-long splint a scheduling question before it is a medical one.",
+  ],
+  localNotes: [
+    { heading: "Video calls and swelling", text: "A nose swells most in the first fortnight and keeps changing for many months. On a screen, a small amount of swelling is visible in close-up. Plan client calls for after the early weeks, or tell the team that you are off for planned surgery." },
+    { heading: "Gym and cycling", text: "Gurgaon has many gyms and cycling groups. Heavy lifting, running and contact sports are usually paused for weeks. Ask for a date for each activity, and ask about glasses and sunglasses. {pending}" },
+    { heading: "Dry air-conditioned rooms", text: "Constant air conditioning dries the inside of the nose. Ask about saline spray, a humidifier and how often to clean the nostrils. {pending}" },
+    { heading: "NRIs and visiting patients", text: "Some patients visit Gurgaon from abroad for a few weeks. The surgeon needs to see you for a splint removal and for checks, so plan a stay of at least the first fortnight, and ask how follow-up works after you go home." },
+  ],
+  sections: [
+    {
+      heading: "Planning swelling around a work calendar",
+      paragraphs: [
+        "A rhinoplasty has three phases that matter at work: the splint week, the bruising fortnight and the long swelling period. In the first week, you are at home and off screens as far as you can manage. In the second and third weeks bruising fades, and most patients are comfortable at a desk. The tip of the nose stays puffy for months, which affects close-up video and photographs more than a meeting across a table.",
+        "Give your employer a clear start and end for leave, and a statement that you may work part-time at first. Avoid promising a date for a presentation within a month of surgery.",
+      ],
+    },
+    {
+      heading: "Glasses, sunglasses and masks",
+      paragraphs: [
+        "Gurgaon's strong summer sun makes sunglasses a daily item. A frame resting on the bridge can press on the healing nose and push the bone. Surgeons give different advice: some say wait a few weeks, others suggest taping the frame to the forehead. Ask for your surgeon's rule.",
+        "The same applies to a mask on a polluted day, and to swimming goggles. Put the question to the surgeon early, because the answer changes how you plan the first month.",
+      ],
+    },
+    {
+      heading: "Follow-up when you do not live in the city",
+      paragraphs: [
+        "Many patients who choose a Gurgaon surgeon live in Delhi, Noida or another state. The surgeon wants to see the nose at splint removal and again over the following months. Ask how many visits are in the plan, which ones can be done by video with photographs, and whether you can see a local doctor for a minor issue and have that doctor call the surgeon.",
+        "Write the follow-up dates in your calendar before the operation, and book flights around them.",
+      ],
+    },
+    {
+      heading: "Choosing a scope that fits the nose",
+      paragraphs: [
+        "Gurgaon quotes may include extras such as a chin implant, cartilage from the ear or rib, or a septum repair. Ask what each line is for, and whether the extra is needed for your face. A surgeon who adds work you did not ask for should explain it in plain terms.",
+        "If you feel pressed to decide on the day of the consultation, take a day. A rhinoplasty is not a procedure to book on a first visit. A second opinion is routine and surgeons expect it.",
+      ],
+    },
+    {
+      heading: "Days when you should not travel",
+      paragraphs: [
+        "Gurgaon's monsoon can flood roads for hours, and a hot afternoon can make a long drive uncomfortable. Choose a date outside the worst weather, and give yourself a backup if a review day falls on a bad one. A bleed or a sudden swelling needs a quick call, and the road should not be the obstacle.",
+        "Ask the hospital how it handles a call from a patient stuck in traffic, and whether a video check can be a first step. {pending}",
+      ],
+    },
+    {
+      heading: "Questions about the airway",
+      paragraphs: [
+        "Even if you want a change of shape only, ask the surgeon how the operation will affect your breathing. A narrowed nostril or a weakened valve can make breathing worse. If you already have a blocked nose or a deviated septum, ask whether it will be corrected in the same operation and how the quote lists it. Insurers treat the two parts differently, so ask for each in writing.",
+      ],
+    },
+  ],
+};
+
+const newRhFaqs: FaqRow[] = [
+  faqRow(T, "delhi", "rh-del-ent", 20, "Should I see an ENT doctor or a plastic surgeon first in Delhi?", "If you cannot breathe through your nose, an ENT doctor can check the airway first. A plastic surgeon with nose training may plan both parts. Ask who does which and whether the quote names the septum work."),
+  faqRow(T, "delhi", "rh-del-mask", 21, "Can I wear a mask in Delhi smog after rhinoplasty?", "Ask your surgeon. A mask strap can press on a swollen nose, and the right time and type vary. {pending}"),
+  faqRow(T, "delhi", "rh-del-photo", 22, "How long before wedding photographs should I plan?", "Swelling can last for months, so several months is often advised. The surgeon advises for your nose. {pending}"),
+  faqRow(T, "delhi", "rh-del-travel", 23, "Can I use the metro in the first week?", "A cab or a family car is easier. A crowded car puts a taped nose at risk of a knock."),
+  faqRow(T, "gurgaon", "rh-gur-video", 20, "Will swelling show on a video call?", "Small swelling can show on a close-up for months. Plan important calls for after the early weeks and ask the surgeon what to expect. {pending}"),
+  faqRow(T, "gurgaon", "rh-gur-gym", 21, "When can I go back to the gym?", "Usually light walking comes first, and weights and contact sports wait for weeks. Ask for a date for each activity. {pending}"),
+  faqRow(T, "gurgaon", "rh-gur-follow", 22, "I live in another city. How will follow-up work?", "Ask for the number of visits, which can be video and photograph checks, and a local doctor who can contact the surgeon."),
+  faqRow(T, "gurgaon", "rh-gur-extra", 23, "My quote adds a chin implant. Do I need it?", "Ask what the extra is for and whether it suits your face. You can ask for a separate price and a second opinion."),
+];
+
 export const rhinoplasty: PlasticTopic = {
   kind: "pillar",
   treatment: {
@@ -575,6 +775,6 @@ export const rhinoplasty: PlasticTopic = {
     images: { hero: {}, operation: {}, recovery: {}, card: {} },
   },
   costLines: rhCosts,
-  faqs,
-  cityPages: [rhKanpur, rhLucknow],
+  faqs: [...faqs, ...newRhFaqs],
+  cityPages: [rhKanpur, rhLucknow, rhDelhi, rhGurgaon],
 };

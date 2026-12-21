@@ -563,6 +563,206 @@ const faqs: FaqRow[] = [
   faqRow(T, "lucknow", "tt-lko-monsoon", 23, "What should I do about dressings in the monsoon?", "Ask how to keep dressings dry, how often they are changed, and what to do if you cannot reach the hospital on a review day."),
 ];
 
+// ------------------------------------------------------------------ Delhi and Gurgaon city pages (release 5)
+const ttDelhi: CityTreatmentPage = {
+  ...cityBase(T, "delhi"),
+  seoTitle: "Tummy Tuck in Delhi: Cost, Recovery, Risks",
+  h1: "Tummy tuck in Delhi",
+  metaDescription: "Tummy tuck in Delhi: how type and nights in hospital shape the sample bill, recovery in a walk-up builder floor, NCR travel and winter air.",
+  intro: "A tummy tuck in Delhi is priced by type, nights in hospital and add-ons, and no price is shown yet because no partner facility is confirmed. The local question is the home you return to: many Delhi families live on upper floors of buildings without a lift, and that shapes the first fortnight more than the choice of hospital.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Delhi yet. Delhi has hospitals of every size, from large multi-speciality units to small nursing homes, and only some are set up for operations that need overnight beds and a drain plan. Ask each one what it does regularly before comparing totals.",
+    partners: [{ type: "Hospital with theatre and overnight beds in Delhi (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "Registration of the surgeon", why: "Delhi has many people calling themselves cosmetic surgeons", ask: "Which register lists you, and can I see the entry before I pay?" },
+      { check: "Who is on the ward at night", why: "A drain can leak or a leg can swell after midnight", ask: "Which doctor is in the building overnight, and how do I reach the surgeon?" },
+      { check: "Discharge by lift and car", why: "A tight abdomen makes a long walk from the ward to the gate hard", ask: "Can a wheelchair take me to the car, and how far is the pick-up point?" },
+    ],
+  },
+  travel: {
+    intro: "Delhi is a hub, so patients arrive from Noida, Ghaziabad, Faridabad and Gurgaon by road, and from other states by rail and air. The travel question after a tummy tuck is the ride home: bumps, a seat belt across a fresh wound and a long red light at an inner ring road junction.",
+    airport: "Indira Gandhi International Airport (to be verified for terminal and road time to your hospital)",
+    station: "New Delhi, Old Delhi, Hazrat Nizamuddin and Anand Vihar stations serve different directions",
+    stayDays: "To be confirmed by the partner. Two or more nights in hospital are common for a tummy tuck {pending}",
+    metro: "The Delhi Metro reaches most of the city, with stairs and crowds at interchanges. After a tummy tuck a cab or a family car is easier, and a first coach for women does not solve the stairs.",
+    roadTimes: [
+      { from: "Noida", time: "45 to 90 min", tip: "Ask for review slots outside the morning and evening peaks" },
+      { from: "Ghaziabad", time: "50 to 100 min", tip: "Anand Vihar side traffic can double the time, so leave early" },
+      { from: "Faridabad", time: "45 to 90 min", tip: "Plan a seat cushion and a slow driver for the road over the flyovers" },
+      { from: "Gurgaon", time: "40 to 90 min", tip: "The NH48 stretch is slow at peak hours, so book mid-day reviews" },
+    ],
+    privacyNote: "Delhi is large enough to be anonymous. A guest house near the hospital or a relative's flat in another colony lets you recover without neighbours asking why you are walking bent over.",
+    mapCaption: "Travel into Delhi from the NCR towns and from the stations, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Delhi hospital, if any, will do tummy tucks for partner patients, and the nights it plans", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: Delhi winter air quality and any action-plan restrictions on construction or travel (public CPCB data, month and station)", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: guest house or serviced stay rates near the hospital, and the distance", source: "", asOf: "" },
+  ],
+  usefulness: "For people in Delhi and the NCR towns who want to know how a walk-up home, the summer heat, winter air and the ring road traffic change a tummy tuck plan, and what to ask before choosing among Delhi's many hospitals.",
+  localCopy: [
+    "A builder floor with no lift is the most common Delhi obstacle in the first two weeks.",
+    "Delhi patients often travel across the Yamuna or from a Gurgaon office for the drain review.",
+    "The choice in Delhi is wide, so the useful skill is comparing the same scope across several quotes.",
+  ],
+  localNotes: [
+    { heading: "Builder floors and stairs", text: "A large share of Delhi homes are on the second or third floor of a low-rise building with no lift. Count the steps from the street to your door, and plan to come home on discharge day with two adults beside you." },
+    { heading: "Summer at 45 degrees", text: "May and June can be very hot. A garment worn day and night traps sweat, so ask about a cotton layer, a second garment and a cool room. An air cooler near the bed helps some people. {tbc}" },
+    { heading: "Winter air and a cough", text: "Delhi has weeks of poor air in winter. A cough pulls on a fresh abdominal repair. We make no claim about air and healing. Ask the surgeon about winter dates and how to control a cough. {pending}" },
+    { heading: "Out-of-state patients", text: "Delhi receives patients from Bihar, Uttar Pradesh, Punjab and further. Ask the hospital how long you must stay in the city before it is reasonable to travel home by train or plane. {pending}" },
+  ],
+  sections: [
+    {
+      heading: "The walk-up problem",
+      paragraphs: [
+        "Ask a Delhi surgeon about the first week and the first thing they may ask you is how many stairs lead to your bed. Builder floors, old colony houses and some cooperative flats have no lift. A person with a tight abdomen, a garment and a drain bottle climbs slowly, one hand on the rail, with a helper behind.",
+        "There are workable answers. Some patients spend the first fortnight at a parent's ground floor flat or a relative's home with a lift. Others book a guest house for the nights between discharge and the drain review. Decide before the date is fixed, because a good date is useless if you cannot get home.",
+      ],
+    },
+    {
+      heading: "The road across the NCR",
+      paragraphs: [
+        "A review visit from Noida, Ghaziabad or Faridabad can take longer than the visit itself. The Yamuna crossings, the Ring Road and the NH48 stretch each have their bad hours. A seat belt sits right over the lower abdomen, and a small folded towel between belt and garment is a common comfort, though you should ask what your surgeon prefers.",
+        "Ask for review slots at the hours when the road is calm, and for a written note of what to do if a drain stops working on a Sunday.",
+      ],
+    },
+    {
+      heading: "Choosing among many hospitals",
+      paragraphs: [
+        "Delhi's problem is too much choice. Quotes for a tummy tuck arrive from five or six places with five or six different scopes. One may include muscle repair and two nights. Another may price the garment, the drain and the dressings separately.",
+        "Write the same four questions to every hospital: which type, which muscle work, how many nights, which items are extra. Then lay the answers side by side. The cost page at the end of this guide explains how to read the lines. A big name on a hoarding tells you nothing about the operation in your quote.",
+      ],
+    },
+    {
+      heading: "Offices, domestic help and the first fortnight",
+      paragraphs: [
+        "Many Delhi households rely on domestic help for cooking and cleaning. A tummy tuck patient is told not to lift, bend or stretch, so ask your helper to take on extra tasks for two weeks and agree the pay in advance. If you have small children, someone must lift them, because you cannot.",
+        "Office workers in the city often use the metro for a long commute. Plan for work from home in the early weeks, and ask your employer what leave rules apply for planned surgery.",
+      ],
+    },
+    {
+      heading: "Weddings, festivals and winter",
+      paragraphs: [
+        "The Delhi wedding season runs through the cool months, and many people want to be ready for a family function. A tummy tuck leaves swelling for months, so a date a few weeks before a function is risky. Surgeons often advise a long gap. {pending}",
+        "Winter has one practical benefit: a garment is easier to wear in a cool season. It also brings poor air and respiratory infections, so ask how to protect your cough in January.",
+      ],
+    },
+    {
+      heading: "Who looks after the house",
+      paragraphs: [
+        "Many Delhi households have a cook or a maid who comes for a few hours. Ask yours to extend the hours for two weeks and agree the pay in advance. Plan who answers the door, takes in deliveries and speaks to the building guard, because you will not want to climb stairs for each ring. A family member who stays in the same room for the first nights is worth more than any equipment you can buy.",
+      ],
+    },
+  ],
+};
+
+const ttGurgaon: CityTreatmentPage = {
+  ...cityBase(T, "gurgaon"),
+  seoTitle: "Tummy Tuck in Gurgaon: Cost, Recovery, Risks",
+  h1: "Tummy tuck in Gurgaon",
+  metaDescription: "Tummy tuck in Gurgaon: sample cost lines, planning around corporate leave and hybrid work, recovery in a high-rise society, and NH48 travel.",
+  intro: "The sample total for a tummy tuck in Gurgaon depends on type, nights in hospital and add-ons, and no price is shown because no partner facility is confirmed. Gurgaon patients are often working professionals in nuclear households, so the useful questions are who looks after you at night, how much leave you can take and what your employer's policy covers.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Gurgaon yet. The city has a cluster of large private hospitals and many smaller units along its main roads. A tummy tuck needs overnight beds and a clot and drain plan, so a day-care centre without beds is not the right setting.",
+    partners: [{ type: "Hospital with theatre and overnight beds in Gurgaon (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "A written estimate with a cap", why: "Corporate hospitals bill in many small lines", ask: "Can I have a written package with what happens to the price if I need an extra night?" },
+      { check: "Fitness checks in one visit", why: "Working patients cannot spend three mornings on tests", ask: "Which tests are needed, and can they be done on one day?" },
+      { check: "Out-of-hours contact", why: "Many patients are alone at night in a nuclear household", ask: "Who answers my call at 2 am, and how fast can I be seen?" },
+    ],
+  },
+  travel: {
+    intro: "Gurgaon is a commuter city that sits next to Delhi's airport. People arrive from Delhi, Noida and Faridabad, and some fly in from other cities and stay a few days. The travel question after a tummy tuck is how to move a person with a garment through traffic that stops on NH48, Golf Course Road and Sohna Road at predictable hours.",
+    airport: "Indira Gandhi International Airport is close to Gurgaon (to be verified for road time)",
+    station: "Gurgaon railway station is small, and many long-distance travellers use New Delhi or Delhi Cantt (to be verified)",
+    stayDays: "To be confirmed by the partner. Two or more nights in hospital are common for a tummy tuck {pending}",
+    metro: "The Delhi Metro Yellow Line and the Rapid Metro serve parts of the city (to be verified). A cab to the door is easier after surgery, and a car with a high seat is easier than a low sedan.",
+    roadTimes: [
+      { from: "South Delhi", time: "30 to 75 min", tip: "Avoid the evening return on NH48 for review visits" },
+      { from: "Noida", time: "75 to 150 min", tip: "Ask whether the dressing review can be a video check followed by one visit" },
+      { from: "Faridabad", time: "60 to 120 min", tip: "Plan a night in Gurgaon if the drain visit falls early" },
+      { from: "Delhi airport", time: "20 to 50 min", tip: "Fly in only after the surgeon says you may fly home again {pending}" },
+    ],
+    privacyNote: "Gated societies with security desks help privacy, but staff and neighbours notice a patient coming home in a wheelchair. Decide what you will say, and brief the guard about visitors.",
+    mapCaption: "Travel into Gurgaon from Delhi, the NCR towns and the airport, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Gurgaon hospital, if any, will do tummy tucks for partner patients, and the nights it plans", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: current road times on NH48 and Golf Course Road at peak hours (traffic data, date)", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: whether Haryana or Gurgaon hospitals publish package rates for cosmetic surgery", source: "", asOf: "" },
+  ],
+  usefulness: "For working professionals and young families in Gurgaon who need to plan leave, night-time help and the commute around a tummy tuck, and for patients flying in who ask how long to stay before they fly home.",
+  localCopy: [
+    "A Gurgaon plan usually starts with the calendar of a working parent, not with the operation.",
+    "High-rise societies with lifts remove the stair problem and add a different one: strangers noticing.",
+    "Corporate group insurance rarely covers cosmetic surgery, and the hernia part may be treated differently.",
+  ],
+  localNotes: [
+    { heading: "Lifts and gated societies", text: "Most Gurgaon homes are in high-rise societies with lifts and a security desk. That helps the first week. Confirm that the lift is working on discharge day and that a wheelchair can reach it." },
+    { heading: "The night caregiver gap", text: "Many Gurgaon households are nuclear, with both adults working. A tummy tuck patient needs a capable adult at night for the first days. Ask the hospital whether it can arrange an attendant or a nurse at home, and what it costs. {tbc}" },
+    { heading: "Air conditioning and dry skin", text: "Offices and homes run air conditioning for months. It dries the skin under a garment and can make a rash itchier. Ask which moisturiser and which washing routine the surgeon allows." },
+    { heading: "Fly-in patients", text: "Some patients fly into Delhi and travel to Gurgaon. The surgeon decides how long you stay before a flight home, because long sitting raises the chance of leg clots. {pending}" },
+  ],
+  sections: [
+    {
+      heading: "Leave, hybrid work and the calendar",
+      paragraphs: [
+        "A planned operation is easier to explain to a Gurgaon employer than a sudden one. Most corporate offices have a medical leave policy, and a surgeon's letter is usually enough. Read the policy for the number of days, the need for a fitness note on return and whether leave without pay applies if you need more than the usual fortnight.",
+        "Hybrid work helps, but a laptop on a bed with a tight abdomen is tiring. Plan a half-day pattern at first, with a video call that you can end early.",
+      ],
+    },
+    {
+      heading: "Insurance in a corporate package",
+      paragraphs: [
+        "Group health cover from an employer is common here. A tummy tuck for appearance is usually excluded, while a hernia repair done in the same operation may be treated differently. Do not assume. Ask the insurer or the HR team in writing, and ask the surgeon how the hospital would code each part of the operation.",
+        "If any part is claimed, the paperwork needs the surgeon's notes and sometimes a prior approval before the operation. Start early, since approvals can take days.",
+      ],
+    },
+    {
+      heading: "Who holds the house together",
+      paragraphs: [
+        "In a nuclear household the person having surgery is often the one who runs the house. Write a two-week plan before the date: who cooks, who drops the children at school, who answers the door, and who stays the first three nights. A cook or a nanny may be on a monthly arrangement that needs an extra hour a day for a while.",
+        "Ask whether your parents can come from another city. A grandparent's help for two weeks changes the recovery more than any gadget does.",
+      ],
+    },
+    {
+      heading: "Traffic and the review visit",
+      paragraphs: [
+        "A Gurgaon commute can take twice as long at 6 pm as at noon. Ask the hospital for review slots in the middle of the day, and note which gates and parking spots are close to the consulting rooms. After a tummy tuck, a long walk from a basement car park is tiring.",
+        "If you live in Noida or West Delhi, ask whether the first dressing change can be done near home. A written wound plan and a local doctor who can call the surgeon cut the number of long trips.",
+      ],
+    },
+    {
+      heading: "Monsoon roads and the garment",
+      paragraphs: [
+        "Gurgaon has a reputation for waterlogged roads in heavy monsoon rain, and a flooded underpass can add hours to a trip. If your date falls in July or August, ask what you should do if you cannot reach the hospital on a review day, and how to keep dressings dry in humid weather. {pending}",
+        "Humidity makes a garment feel heavier, so ask for a spare and a drying plan. Some patients prefer a date in the cooler months for this reason.",
+      ],
+    },
+    {
+      heading: "Questions to settle at the consultation",
+      paragraphs: [
+        "Ask the surgeon how long the operation will take, how many nights the quote assumes, which type of tummy tuck is planned and whether the muscle is repaired. Ask what you pay for an extra night and for a second garment. In Gurgaon, many hospitals bill by line item, so ask for the total in writing and for a note on what can change it. Take a relative to hear the answers.",
+      ],
+    },
+  ],
+};
+
+const newTtFaqs: FaqRow[] = [
+  faqRow(T, "delhi", "tt-del-stairs", 20, "My flat in Delhi has no lift. Can I still have a tummy tuck?", "Many people do, with a plan. Count the stairs, arrange two helpers for discharge day, and ask whether a ground floor stay or a guest house for the first fortnight is easier."),
+  faqRow(T, "delhi", "tt-del-air", 21, "Does Delhi winter air matter for recovery?", "Poor air can bring coughs and chest infections, and a cough pulls on the repair. Ask the surgeon about winter dates and cough control. We make no claim that air changes healing. {pending}"),
+  faqRow(T, "delhi", "tt-del-ncr", 22, "I live in Noida. How do I manage the review visits?", "Ask for slots outside the peak hours, a written wound plan and a nearby doctor who can call the surgeon. A cab with a cushion is easier than the metro."),
+  faqRow(T, "delhi", "tt-del-quotes", 23, "How do I compare tummy tuck quotes from several Delhi hospitals?", "Ask each for the type, the muscle work, the nights and the extras in writing. Compare only the same scope. See the [cost page](/cost/tummy-tuck)."),
+  faqRow(T, "gurgaon", "tt-gur-leave", 20, "How much leave should I plan in a Gurgaon office job?", "Desk work often resumes in two to three weeks, part-time at first, but the surgeon sets the date. Read your leave policy and ask for a letter. {pending}"),
+  faqRow(T, "gurgaon", "tt-gur-night", 21, "I live alone with a partner who works. Who stays at night?", "A capable adult should be with you for the first nights. Ask the hospital about a home nurse, and ask a relative to come for the first week."),
+  faqRow(T, "gurgaon", "tt-gur-insurance", 22, "Will my company health cover pay for a tummy tuck?", "Usually not for cosmetic reasons. A related medical repair may be treated differently. Ask the insurer in writing before you book."),
+  faqRow(T, "gurgaon", "tt-gur-fly", 23, "I fly into Delhi for the operation. When can I fly home?", "The surgeon decides, because long sitting raises the chance of leg clots. Ask for a date in writing before you buy a return ticket. {pending}"),
+];
+
 export const tummyTuck: PlasticTopic = {
   kind: "pillar",
   treatment: {
@@ -580,6 +780,6 @@ export const tummyTuck: PlasticTopic = {
     images: { hero: {}, operation: {}, recovery: {}, card: {} },
   },
   costLines: ttCosts,
-  faqs,
-  cityPages: [ttKanpur, ttLucknow],
+  faqs: [...faqs, ...newTtFaqs],
+  cityPages: [ttKanpur, ttLucknow, ttDelhi, ttGurgaon],
 };

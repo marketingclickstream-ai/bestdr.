@@ -11,6 +11,9 @@ import * as hairTransplant from "./hair-transplant";
 import * as plasticRecovery from "./plastic-recovery";
 import * as plasticGuides from "./plastic-guides";
 import * as plasticCost from "./plastic-cost";
+import * as plasticMoreRecovery from "./plastic-more-recovery";
+import * as plasticMoreCandidacy from "./plastic-more-candidacy";
+import * as plasticMoreGuides from "./plastic-more-guides";
 
 // The blog list. Written guides (gynecomastia.ts, liposuction.ts and the six skin, hair and anti-aging files) replace
 // the stub with the same slug; stubs without a written guide stay as drafts. Any exported array of posts in those files is picked up.
@@ -30,6 +33,9 @@ const written = [
   ...fromModule(plasticRecovery),
   ...fromModule(plasticGuides),
   ...fromModule(plasticCost),
+  ...fromModule(plasticMoreRecovery),
+  ...fromModule(plasticMoreCandidacy),
+  ...fromModule(plasticMoreGuides),
 ];
 const writtenSlugs = new Set(written.map((p) => p.slug));
 

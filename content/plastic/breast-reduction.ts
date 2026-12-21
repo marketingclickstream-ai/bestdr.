@@ -554,6 +554,206 @@ const faqs: FaqRow[] = [
   faqRow(T, "lucknow", "br-lko-winter", 23, "Is a cough a problem in winter?", "A cough is painful with a tender chest. Tell the surgeon if you catch a cold, and ask which medicines are fine."),
 ];
 
+// ------------------------------------------------------------------ Delhi and Gurgaon city pages (release 5)
+const brDelhi: CityTreatmentPage = {
+  ...cityBase(T, "delhi"),
+  seoTitle: "Breast Reduction in Delhi: Cost, Recovery, Risks",
+  h1: "Breast reduction in Delhi",
+  metaDescription: "Breast reduction in Delhi: sample cost lines, the route from orthopaedic and physio care, standing commutes, summer heat and records for insurers.",
+  intro: "The sample total for breast reduction in Delhi depends on the scar pattern, the amount removed and the facility. No price is shown because no partner facility is confirmed. Many Delhi patients arrive after an orthopaedic doctor or physiotherapist has treated neck and back pain, so the first task is to bring those records to the surgeon.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Delhi yet. Breast reduction is a longer operation than many cosmetic ones, usually under general anaesthesia with overnight care, and the tissue removed is sent for testing. Ask whether the unit does this routinely.",
+    partners: [{ type: "Hospital with theatre and overnight beds in Delhi (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "Tissue testing in the plan", why: "Removed tissue is usually examined in a laboratory", ask: "Is the test included, and who explains the report to me?" },
+      { check: "Blood arrangements", why: "Larger reductions may need blood checks", ask: "What blood tests are done, and is a transfusion policy part of the plan?" },
+      { check: "A written note for insurers", why: "Claims need records of symptoms and treatment tried", ask: "Will you write a clear statement of my symptoms and the weight to be removed?" },
+    ],
+  },
+  travel: {
+    intro: "Delhi receives patients from the NCR towns and further states for breast reduction. The trip home is gentler than a tummy tuck's, but a bandaged chest and a surgical bra make bumps and crowds unpleasant. Metro stairs and bus handles are the part to plan.",
+    airport: "Indira Gandhi International Airport (to be verified for terminal and road time to your hospital)",
+    station: "New Delhi, Old Delhi, Hazrat Nizamuddin and Anand Vihar stations serve different directions",
+    stayDays: "To be confirmed by the partner. One or two nights in hospital are common {pending}",
+    metro: "The Delhi Metro has a coach for women and many stairs. For the first weeks, a cab with a companion is easier, because crowds jostle the chest.",
+    roadTimes: [
+      { from: "Noida", time: "45 to 90 min", tip: "Ask for dressing visits outside the peak hours" },
+      { from: "Ghaziabad", time: "50 to 100 min", tip: "Anand Vihar side traffic can double the time" },
+      { from: "Faridabad", time: "45 to 90 min", tip: "A seat cushion and a folded cloth under the belt help" },
+      { from: "Gurgaon", time: "40 to 90 min", tip: "Mid-day visits avoid the worst NH48 hours" },
+    ],
+    privacyNote: "Delhi lets you keep it private. If you work in a crowded office, you can say you are having a planned operation for back pain, which is true.",
+    mapCaption: "Travel into Delhi from the NCR towns and from the stations, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Delhi hospital, if any, will do breast reduction for partner patients, and the nights it plans", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: whether Delhi hospitals publish package rates and what they include", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: summer temperature figures for wearing a surgical bra (public data, month)", source: "", asOf: "" },
+  ],
+  usefulness: "For people in Delhi who have already tried physiotherapy, bras and exercises for neck, shoulder and back pain, and want to know how to carry those records to a surgeon and plan a recovery that fits a commute on public transport.",
+  localCopy: [
+    "A Delhi referral often runs from orthopaedic doctor to physiotherapist to surgeon, and the paper trail helps.",
+    "Standing in metro and bus carriages with heavy breasts is a daily problem that few clinics ask about.",
+    "The summer heat is the first thing a Delhi patient meets in a surgical bra.",
+  ],
+  localNotes: [
+    { heading: "The paper trail", text: "Bring prescriptions, physiotherapy notes, scan reports and photographs of bra strap grooves if you have them. A surgeon wants evidence that you have tried non-surgical care. Keep copies for any insurer." },
+    { heading: "Standing on the metro", text: "Long standing journeys put weight on the shoulders. After surgery, standing and bumps still hurt. A seat in the women's coach cannot be counted on, so plan a cab for the first fortnight." },
+    { heading: "Summer bra and the wound fold", text: "Heat and sweat gather in the fold beneath the breast, where the wound lies. Ask how to keep it dry and which bra and cotton layers to wear. {pending}" },
+    { heading: "Female surgeon or attendant", text: "Many women ask for a female attendant or a female doctor at examinations. Ask what is possible at your hospital." },
+  ],
+  sections: [
+    {
+      heading: "From orthopaedic care to a surgeon",
+      paragraphs: [
+        "Many people in Delhi first see an orthopaedic doctor for neck and back pain, then a physiotherapist, and only then a plastic surgeon. A tidy record of that route helps the surgeon see that surgery is a considered step. It also helps if your insurer asks for evidence of non-surgical treatment.",
+        "Put the papers in date order: the first complaint, the scans, the exercises and the dates of physiotherapy. Add notes about grooves from bra straps, rashes under the fold and pain when running or sleeping.",
+      ],
+    },
+    {
+      heading: "The commute with a tender chest",
+      paragraphs: [
+        "A typical Delhi commute means standing on the metro or sitting in a bus where people lean on you. After breast reduction, a dressing and a tight surgical bra lie over a tender chest, and a stranger's elbow hurts. For the first two to three weeks, a cab with a seat belt cushion is easier. Ask the surgeon how long before you can take the metro. {pending}",
+        "Bags are another point. A shoulder bag strap presses on the chest and the wound. A rucksack on both shoulders is better once you are allowed to lift, but the first weeks are for carrying nothing heavy.",
+      ],
+    },
+    {
+      heading: "Heat, fold and fabric",
+      paragraphs: [
+        "In summer, a surgical bra gathers sweat. The skin beneath it can get a rash, and the fold under the breast is slow to dry. Ask the nurse how to clean around the dressing and how often to change the bra. Buy soft cotton camisoles in a size larger than usual. Avoid synthetic fabrics next to the skin.",
+        "In winter, a shawl or a loose kurta over the bra is easy to wear. Ask about underwire, which most surgeons restrict for weeks.",
+      ],
+    },
+    {
+      heading: "Weight, size and what to ask",
+      paragraphs: [
+        "Surgeons often ask about weight, because a large change in weight after surgery alters the breast again. Some prefer to operate when your weight has been stable for a time. Ask about your case and do not take advice from a website. {pending}",
+        "Ask how the surgeon estimates the amount to be removed, whether a tissue test is included, and how nipple feeling and later breastfeeding may be affected. A frank answer includes what cannot be predicted.",
+      ],
+    },
+    {
+      heading: "Planning around college, work and family",
+      paragraphs: [
+        "Delhi has thousands of college students and working women. Students often plan the operation for a vacation. For a job, ask your surgeon for a letter about lifting restrictions. For a household role, line up help for cooking and for lifting a child.",
+        "Tell the surgeon about any plans to marry or to have a child in the next few years, since this affects the plan.",
+      ],
+    },
+    {
+      heading: "Bras, tailors and the right size",
+      paragraphs: [
+        "Before surgery, many Delhi patients wear a heavy support bra in a size that is hard to find. After surgery you need a soft surgical bra in a smaller size, and later regular bras in a different size again. Do not buy many bras early, since swelling and healing change your size for months. Ask your surgeon for a rough timeline for the first good fitting.",
+      ],
+    },
+  ],
+};
+
+const brGurgaon: CityTreatmentPage = {
+  ...cityBase(T, "gurgaon"),
+  seoTitle: "Breast Reduction in Gurgaon: Cost, Recovery",
+  h1: "Breast reduction in Gurgaon",
+  metaDescription: "Breast reduction in Gurgaon: sample cost lines, desk ergonomics and gym limits, group policy wording, recovery in a high-rise flat and road travel.",
+  intro: "The sample total for breast reduction in Gurgaon depends on the scar pattern, the amount removed and the facility. No price is shown because no partner facility is confirmed. In Gurgaon many patients sit at a laptop for ten hours, and the shoulder and neck pain from large breasts is one of the reasons they enquire.",
+  includes: { ...surgicalIncludes },
+  facilities: {
+    intro: "No partner facility is confirmed in Gurgaon yet. Breast reduction needs general anaesthesia and one or two nights in hospital, so a unit with beds and an anaesthetist on site is needed. Ask what the hospital does routinely.",
+    partners: [{ type: "Hospital with theatre and overnight beds in Gurgaon (to be confirmed)", count: null }],
+    accreditation: null,
+    checks: [
+      { check: "Pre-authorisation help for claims", why: "Group policies may cover a functional reduction after review", ask: "Do you help with the insurer's pre-approval and what paperwork do you provide?" },
+      { check: "Anaesthesia fitness check", why: "A long operation needs a fitness assessment", ask: "Which tests are required and can they be done on one day?" },
+      { check: "Contact after discharge", why: "Fluid or wound problems can show at home", ask: "Whom do I call on a Sunday, and can I send a photograph?" },
+    ],
+  },
+  travel: {
+    intro: "Most patients live in Gurgaon or in Delhi and the NCR towns. The trips are a ride home after discharge, two or three dressing visits, and later checks. The ride in a car is the part to plan well.",
+    airport: "Indira Gandhi International Airport is close to Gurgaon (to be verified for road time)",
+    station: "Gurgaon railway station is small, and many long-distance travellers use New Delhi or Delhi Cantt (to be verified)",
+    stayDays: "To be confirmed by the partner. One or two nights in hospital are common {pending}",
+    metro: "The Delhi Metro Yellow Line and the Rapid Metro serve parts of the city (to be verified). A cab or a company car is easier after surgery.",
+    roadTimes: [
+      { from: "South Delhi", time: "30 to 75 min", tip: "A mid-day visit avoids the NH48 evening queue" },
+      { from: "Noida", time: "75 to 150 min", tip: "Ask whether a photo check can replace the second dressing visit" },
+      { from: "Faridabad", time: "60 to 120 min", tip: "Plan a seat cushion for the road" },
+      { from: "Delhi airport", time: "20 to 50 min", tip: "Ask when you can fly home, and book the ticket after the answer {pending}" },
+    ],
+    privacyNote: "Medical leave is a routine matter in corporate offices, and a planned operation for pain needs no detail. Share only what you choose to with colleagues.",
+    mapCaption: "Travel into Gurgaon from Delhi, the NCR towns and the airport, no building shown.",
+  },
+  localContext: [
+    { text: "NEEDS REAL DATA: which Gurgaon hospital, if any, will do breast reduction for partner patients, and the nights it plans", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: whether Gurgaon hospitals support pre-authorisation for functional breast reduction", source: "", asOf: "" },
+    { text: "NEEDS REAL DATA: current road times on NH48 at peak hours", source: "", asOf: "" },
+  ],
+  usefulness: "For desk workers in Gurgaon with neck, shoulder and back pain who want to plan leave, gym limits and insurer paperwork, and to ask the right questions about a long operation.",
+  localCopy: [
+    "Gurgaon patients often come from a ten-hour laptop day, so the first symptom they describe is a stiff neck.",
+    "Corporate policies are common here, and the question is whether a functional reduction is covered.",
+    "High-rise flats with lifts help the first week, and a nuclear household makes the helper question harder.",
+  ],
+  localNotes: [
+    { heading: "Laptop, neck and shoulders", text: "Hours at a desk strain a neck that already carries heavy breasts. A physiotherapist can note this, and an ergonomic assessment at work may be recorded. Bring those notes to the surgeon." },
+    { heading: "Group policies and pre-approval", text: "Some corporate policies cover a reduction when it is for symptoms and not for looks. Read the wording, and ask the hospital about pre-approval before the operation. {pending}" },
+    { heading: "Gym and yoga", text: "Many Gurgaon patients cannot exercise comfortably before surgery. After it, running and weights wait for weeks. Ask for the dates. {pending}" },
+    { heading: "A helper for the first fortnight", text: "In a nuclear household, you may have no one at home in the day. Ask a family member or a trained attendant to come for the first two weeks." },
+  ],
+  sections: [
+    {
+      heading: "The ten-hour desk and the pain diary",
+      paragraphs: [
+        "A Gurgaon day often means eight to ten hours at a laptop. A patient with large breasts describes neck tension by afternoon, grooves in the shoulders from bra straps and headaches. A simple log for two weeks, with times, pain scores and what helped, shows the surgeon how the symptoms affect you.",
+        "Add a note from a physiotherapist or doctor. If your employer has an occupational health nurse, ask whether a short note is possible. Surgeons and insurers both value a dated record.",
+      ],
+    },
+    {
+      heading: "Insurance wording and the wording of your records",
+      paragraphs: [
+        "Group health cover often comes with a list of exclusions. A reduction for appearance is usually excluded. A reduction for symptoms may be reviewed, and insurers often ask for a record of tried treatments, photographs and an estimate of the tissue to be removed. Do not assume that a claim will be paid, and ask for pre-approval in writing.",
+        "Keep every bill and discharge paper, because claims are made after discharge and some need a second set of documents.",
+      ],
+    },
+    {
+      heading: "Leave and the return to a desk",
+      paragraphs: [
+        "A desk job can restart in two to three weeks in many plans, part-time at first. A job with travel or lifting needs longer. {pending} Ask your surgeon for a letter that names the restriction, the length and any need for a flexible schedule.",
+        "A laptop bag is a problem. Use a wheeled bag or leave the laptop at the office. Avoid carrying anything heavy on one shoulder.",
+      ],
+    },
+    {
+      heading: "The first week in a high-rise flat",
+      paragraphs: [
+        "A lift and a security desk make discharge day simple, but they do not help you wash your hair or reach a high shelf. Put clothes, plates and medicines at waist height. Ask the hospital how to shower with dressings. Expect to sleep propped on pillows for some nights, and choose front-opening tops.",
+        "If you have a child, help for lifting is the main constraint. Plan it before the date.",
+      ],
+    },
+    {
+      heading: "What to ask about the future",
+      paragraphs: [
+        "Ask how a pregnancy, breastfeeding and weight change may affect the result, and what nipple feeling to expect. Ask about the surgeon's own experience with the technique in your quote, and where you can see written information about risks. A good consultation covers what cannot be predicted.",
+        "If you plan a second opinion in Delhi, bring the same questions and compare the scope in each quote. See the cost page for the lines to compare.",
+      ],
+    },
+    {
+      heading: "What to ask about the scar",
+      paragraphs: [
+        "Breast reduction scars sit around the nipple, down the breast and often along the fold. Ask the surgeon for a drawing and for a view of how the scar looks in a blouse, a swimsuit or a sports top. Ask what happens if the scar widens or becomes raised, and which care you should do. Agree on who will see you if the wound opens in the fold.",
+      ],
+    },
+  ],
+};
+
+const newBrFaqs: FaqRow[] = [
+  faqRow(T, "delhi", "br-del-ortho", 20, "I have seen an orthopaedic doctor for back pain. Does that help?", "Yes. Bring notes, scans and physiotherapy records to the surgeon, and keep copies for an insurer."),
+  faqRow(T, "delhi", "br-del-metro", 21, "Can I take the metro to work after a reduction?", "A cab is easier for the first weeks, because crowds jostle the chest and stairs hurt. Ask the surgeon for a date. {pending}"),
+  faqRow(T, "delhi", "br-del-summer", 22, "How do I cope with the surgical bra in Delhi summer?", "Ask for a second bra, wear cotton layers beneath it and dry the fold well. A rash needs the surgeon's advice."),
+  faqRow(T, "delhi", "br-del-student", 23, "I am a student. When should I plan the operation?", "Many students choose a long break so they can rest for a few weeks. Ask the surgeon for the leave dates and for a letter."),
+  faqRow(T, "gurgaon", "br-gur-desk", 20, "Will my desk job pain improve after surgery?", "Many people notice less strain, but the result varies and no one can promise it. Ask the surgeon what to expect for your case."),
+  faqRow(T, "gurgaon", "br-gur-insurance", 21, "Will my company policy cover a reduction?", "Some policies review a reduction done for symptoms. Appearance alone is usually excluded. Ask for pre-approval in writing."),
+  faqRow(T, "gurgaon", "br-gur-gym", 22, "When can I go back to the gym?", "Walking usually comes first, and weights and running wait for weeks. Your surgeon gives the dates. {pending}"),
+  faqRow(T, "gurgaon", "br-gur-help", 23, "I have a small child. Who lifts the child?", "You will need help for several weeks. Plan a family member or a trained attendant before the date."),
+];
+
 export const breastReduction: PlasticTopic = {
   kind: "pillar",
   treatment: {
@@ -571,6 +771,6 @@ export const breastReduction: PlasticTopic = {
     images: { hero: {}, operation: {}, recovery: {}, card: {} },
   },
   costLines: brCosts,
-  faqs,
-  cityPages: [brKanpur, brLucknow],
+  faqs: [...faqs, ...newBrFaqs],
+  cityPages: [brKanpur, brLucknow, brDelhi, brGurgaon],
 };
