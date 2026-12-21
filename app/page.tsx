@@ -9,7 +9,7 @@ import { getSite } from "@/lib/data";
 import { homeIsIndexable, isLinkVisible, primeLinks } from "@/lib/pages";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbList, graph, organization } from "@/lib/schema";
-import { groupByCategory } from "@/lib/topic";
+import { groupByCategory, groupPlastic } from "@/lib/topic";
 
 export const revalidate = 3600;
 
@@ -41,9 +41,12 @@ export default async function Home() {
       <div className="wrap">
         <section className="sec tint">
           <SectionHead>Operations and treatments</SectionHead>
-          {groupByCategory(treatments).map((g) => (
-            <div key={g.info.id}>
-              <h3>{g.info.label}</h3>
+          {[
+            ...groupPlastic(treatments.filter((t) => t.category === "surgery"), (t) => t.slug).map((g) => ({ id: g.id, label: g.label, items: g.items })),
+            ...groupByCategory(treatments.filter((t) => t.category !== "surgery")).map((g) => ({ id: g.info.id, label: g.info.label, items: g.items })),
+          ].map((g) => (
+            <div key={g.id}>
+              <h3>{g.label}</h3>
               <ul className="plain">
                 {g.items.map((t) => <li key={t.slug}><Link href={`/${t.slug}`}>{t.name}</Link>{!t.content && <> <SampleChip label="Draft" /></>}</li>)}
               </ul>
