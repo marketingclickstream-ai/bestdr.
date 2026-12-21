@@ -1,6 +1,6 @@
 import type { CareKind, CostUnit, Treatment, TopicCategory } from "@/content/types";
 import { INCLUDE_KEYS, NON_SURGICAL_INCLUDE_DEFS, type IncludeKeyDef } from "@/content/types";
-import { isCostOnly, isPlasticPillar } from "@/content/slugs";
+import { PLASTIC_GROUPS, isCostOnly, isPlasticPillar } from "@/content/slugs";
 
 // Helpers that answer "what kind of topic is this?" in one place, so templates never test slugs.
 
@@ -60,4 +60,21 @@ export function groupByCategory<T extends { category: TopicCategory }>(items: T[
 /** Parent page of a topic in breadcrumbs. */
 export function hubCrumb(t: Pick<Treatment, "category">): { name: string; path: string } {
   return t.category === "surgery" ? { name: "Plastic surgery", path: "/plastic-surgery" } : { name: "Treatments", path: "/treatments" };
+}
+
+/**
+ * Group plastic surgery items for hubs: Face and neck, Breast, Body, Ears and scars.
+ * Gynecomastia sits with Breast and liposuction with Body. Items outside every group are listed last under "More operations".
+ */
+export function groupPlastic<T>(items: T[], slugOf: (item: T) => string): { id: string; label: string; items: T[] }[] {
+  const extra: Record<string, string[]> = { breast: ["gynecomastia-surgery"], body: ["liposuction"] };
+  const used = new Set<T>();
+  const groups = PLASTIC_GROUPS.map((g) => {
+    const order = [...g.slugs as readonly string[], ...(extra[g.id] ?? [])];
+    const list = order.flatMap((slug) => items.filter((i) => slugOf(i) === slug));
+    list.forEach((i) => used.add(i));
+    return { id: g.id, label: g.label, items: list };
+  }).filter((g) => g.items.length > 0);
+  const rest = items.filter((i) => !used.has(i));
+  return rest.length ? [...groups, { id: "more", label: "More operations", items: rest }] : groups;
 }
