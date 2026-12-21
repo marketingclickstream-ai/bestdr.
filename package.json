@@ -14,7 +14,8 @@
     "check:html": "tsx scripts/check-rendered.ts",
     "check:copy": "node scripts/check-copy.mjs",
     "seed:sql": "tsx scripts/generate-seed.ts",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "check:similarity": "node scripts/check-similarity.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.0",
