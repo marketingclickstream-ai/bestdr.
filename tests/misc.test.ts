@@ -32,10 +32,10 @@ describe("routing (C3 allow-list)", () => {
     expect(resolveSlug(fixtures, "rhinoplasty-in-mars")).toBeNull();
     expect(resolveSlug(fixtures, "unknown-treatment-in-delhi")).toBeNull();
   });
-  it("has 11 treatments x 4 cities of city pages", () => {
-    expect(fixtures.treatments).toHaveLength(11);
-    expect(fixtures.pages).toHaveLength(44);
-    expect(allRootSlugs(fixtures).length).toBe(11 + 4 + 44);
+  it("has 26 treatments (18 plastic pillars, gynecomastia, liposuction, 6 skin and hair) x 4 cities of city pages", () => {
+    expect(fixtures.treatments).toHaveLength(26);
+    expect(fixtures.pages).toHaveLength(26 * 4);
+    expect(allRootSlugs(fixtures).length).toBe(26 + 4 + 26 * 4);
   });
 });
 
@@ -95,7 +95,7 @@ describe("QA fixes", () => {
     const privacy = staticPages.find((s) => s.slug === "privacy")!;
     expect(staticIsIndexable(privacy)).toBe(false);
     // A published treatment with no content (a stub) keeps the home page noindex; unpublished stubs do not.
-    const withStub = { ...fixtures, treatments: fixtures.treatments.map((t) => (t.slug === "tummy-tuck" ? { ...t, published: true } : t)) };
+    const withStub = { ...fixtures, treatments: fixtures.treatments.map((t) => (t.slug === "tummy-tuck" ? { ...t, published: true, content: null } : t)) };
     expect(homeIsIndexable(withStub)).toBe(false);
     expect(homeIsIndexable(fixtures)).toBe(true);
     const paths = sitemapPaths(fixtures);
