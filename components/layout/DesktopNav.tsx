@@ -61,7 +61,7 @@ export function DesktopNav({ groups }: { groups: NavGroup[] }) {
                 aria-controls={`sub${i}`}
                 onClick={() => setOpen(open === i ? null : i)}
               />
-              <ul className={`${styles.sub} ${g.links.length > 6 ? styles.mega : ""} ${g.alignRight ? styles.r : ""}`} id={`sub${i}`}>
+              <ul className={`${styles.sub} ${g.links.length > 6 ? styles.mega : ""} ${g.links.length > 24 ? styles.mega3 : ""} ${g.alignRight ? styles.r : ""}`} id={`sub${i}`}>
                 {g.links.map((l, li) => (
                   <Fragment key={l.href + l.label}>
                     {l.group && l.group !== g.links[li - 1]?.group && <li className={styles.gh} role="presentation">{l.group}</li>}

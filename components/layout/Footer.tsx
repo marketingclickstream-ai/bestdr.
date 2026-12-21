@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Fragment } from "react";
 import { DISCLAIMER_GENERAL, NAME_LINE, TAGLINE, type NavLink } from "@/content/site";
 import { ResponsiveDetails } from "../ui/ResponsiveDetails";
 import { SampleChip } from "../ui/SampleChip";
@@ -20,7 +21,12 @@ export function Footer({ groups }: { groups: { label: string; links: NavLink[] }
           {groups.map((g) => (
             <ResponsiveDetails key={g.label} className={styles.fg} summary={g.label} minWidth={768} bare>
               <ul>
-                {g.links.map((l) => <li key={l.href}><Link href={l.href}>{l.label}</Link></li>)}
+                {g.links.map((l, i) => (
+                  <Fragment key={l.href}>
+                    {l.group && l.group !== g.links[i - 1]?.group && <li className={styles.gh} role="presentation">{l.group}</li>}
+                    <li><Link href={l.href}>{l.label}</Link></li>
+                  </Fragment>
+                ))}
                 {g.label === "Legal" && <li><CookieNote /></li>}
               </ul>
             </ResponsiveDetails>
